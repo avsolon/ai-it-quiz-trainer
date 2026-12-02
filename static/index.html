@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111827">
+  <title>AI & IT Quiz Trainer</title>
+  <link rel="stylesheet" href="/static/css/styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="/" aria-label="AI & IT Quiz Trainer — главная">
+        <span class="brand-mark">Q</span>
+        <span><strong>AI & IT</strong><small>QUIZ TRAINER</small></span>
+      </a>
+      <div class="top-actions">
+        <span class="bank-counter" id="bank-counter">Загрузка банка…</span>
+        <button class="icon-btn" id="theme-toggle" aria-label="Переключить тему" title="Переключить тему">☼</button>
+      </div>
+    </header>
+
+    <main>
+      <section id="home-view" class="view active">
+        <div class="hero">
+          <div class="hero-copy">
+            <span class="eyebrow">ПРОВЕРЬ СВОЙ TECH IQ</span>
+            <h1>Знаешь AI.<br><span>Понимаешь IT.</span></h1>
+            <p>Тренируйся на вопросах про нейросети, LLM, разработку и технологии. Учись на ответах, а не просто собирай баллы.</p>
+            <div class="hero-pills"><span>✦ 8 направлений</span><span>✦ Разные уровни</span><span>✦ Объяснения и факты</span></div>
+          </div>
+          <div class="hero-art" aria-hidden="true">
+            <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+            <div class="core-chip">AI<span>×</span>IT</div>
+            <div class="float-chip chip-a">LLM</div><div class="float-chip chip-b">1010</div><div class="float-chip chip-c">RAG</div>
+          </div>
+        </div>
+
+        <div class="section-heading"><div><span class="eyebrow">НАСТРОЙ СВОЙ РАУНД</span><h2>Новый квиз</h2></div></div>
+        <div class="setup-grid">
+          <div class="panel setup-panel">
+            <div class="field">
+              <label for="question-count">Количество вопросов</label>
+              <div class="count-options" id="count-options">
+                <button data-count="10" class="selected">10</button><button data-count="15">15</button>
+                <button data-count="20">20</button><button data-count="30">30</button><button data-count="50">50</button>
+              </div>
+            </div>
+            <div class="field">
+              <label for="difficulty">Сложность</label>
+              <select id="difficulty"><option value="all">Все уровни</option><option value="junior">Junior</option><option value="middle">Middle</option><option value="advanced">Advanced</option></select>
+            </div>
+            <div class="field">
+              <label>Категории</label>
+              <div id="category-list" class="category-list"><span class="muted">Загружаем категории…</span></div>
+            </div>
+            <div class="field">
+              <label for="quiz-mode">Режим</label>
+              <select id="quiz-mode">
+                <option value="mixed">Случайный микс</option><option value="category">Тематический раунд</option>
+                <option value="blitz">Блиц</option><option value="challenge">AI Challenge</option>
+                <option value="interview">Режим собеседования</option><option value="review">Работа над ошибками*</option>
+              </select>
+              <small class="hint">* В первой версии режим повторения использует общий банк; персональная очередь ошибок будет добавлена отдельно.</small>
+            </div>
+            <div class="field inline-field">
+              <label for="include-seen">Включать уже пройденные вопросы</label>
+              <input id="include-seen" type="checkbox" checked>
+            </div>
+            <button id="start-quiz" class="primary-btn">Начать квиз <span>→</span></button>
+            <p id="setup-error" class="error-text" role="alert"></p>
+          </div>
+          <aside class="side-stack">
+            <div class="panel stat-panel"><span class="stat-icon">◈</span><span class="stat-label">Вопросов в банке</span><strong id="stat-bank">—</strong><small>и банк можно расширять</small></div>
+            <div class="panel stat-panel"><span class="stat-icon">✓</span><span class="stat-label">Точность ответов</span><strong id="stat-accuracy">0%</strong><small>по всем попыткам</small></div>
+            <div class="panel tip-panel"><span class="eyebrow">ПОДСКАЗКА</span><p>Не угадывай на скорость. После каждого ответа разбирай объяснение и интересный факт — так знания закрепляются лучше.</p></div>
+          </aside>
+        </div>
+      </section>
+
+      <section id="quiz-view" class="view">
+        <div class="quiz-topline"><button class="text-btn" id="quit-quiz">← Завершить</button><span id="quiz-mode-label">СЛУЧАЙНЫЙ МИКС</span><span id="quiz-counter">01 / 10</span></div>
+        <div class="progress-track"><div id="progress-bar"></div></div>
+        <div class="quiz-layout">
+          <article class="panel question-panel">
+            <div class="question-meta"><span id="question-category">LLM И НЕЙРОСЕТИ</span><span id="question-difficulty" class="level-pill">MIDDLE</span></div>
+            <h2 id="question-text">Загрузка вопроса…</h2>
+            <div id="answer-options" class="answer-options"></div>
+            <div id="answer-feedback" class="answer-feedback" hidden></div>
+            <div class="question-footer"><span id="question-number">ВОПРОС 1</span><button id="next-question" class="primary-btn" disabled>Следующий вопрос <span>→</span></button></div>
+          </article>
+          <aside class="quiz-aside panel"><span class="eyebrow">ТВОЙ ПРОГРЕСС</span><div class="big-progress" id="progress-percent">0%</div><p>Продолжай — каждый вопрос добавляет немного системности в знания.</p><div class="mini-stats"><div><strong id="live-correct">0</strong><small>Верно</small></div><div><strong id="live-wrong">0</strong><small>Ошибки</small></div></div></aside>
+        </div>
+      </section>
+
+      <section id="results-view" class="view">
+        <div class="results-hero">
+          <span class="eyebrow">РАУНД ЗАВЕРШЁН</span><h1 id="result-title">Отличная работа!</h1><p id="result-subtitle">Вот как прошёл твой квиз.</p>
+          <div class="score-ring" id="score-ring"><strong id="result-score">0%</strong><small>ТОЧНОСТЬ</small></div>
+          <div class="result-stats"><div><strong id="result-correct">0</strong><span>Верно</span></div><div><strong id="result-wrong">0</strong><span>Ошибки</span></div><div><strong id="result-skipped">0</strong><span>Пропущено</span></div></div>
+          <button class="primary-btn" id="back-home">На главную <span>→</span></button>
+        </div>
+        <div class="section-heading"><div><span class="eyebrow">РАЗБОР ОТВЕТОВ</span><h2>Что стоит запомнить</h2></div></div>
+        <div id="result-review" class="review-list"></div>
+      </section>
+
+      <section id="stats-view" class="view">
+        <div class="section-heading"><div><span class="eyebrow">ТВОЙ ПРОГРЕСС</span><h2>Статистика</h2></div><button class="text-btn" id="stats-home">← На главную</button></div>
+        <div class="stats-grid">
+          <div class="panel stat-panel"><span class="stat-label">Вопросов в банке</span><strong id="s-bank">—</strong></div>
+          <div class="panel stat-panel"><span class="stat-label">Ответов дано</span><strong id="s-answered">—</strong></div>
+          <div class="panel stat-panel"><span class="stat-label">Правильных ответов</span><strong id="s-correct">—</strong></div>
+          <div class="panel stat-panel"><span class="stat-label">Точность</span><strong id="s-accuracy">—</strong></div>
+          <div class="panel stat-panel"><span class="stat-label">Завершено квизов</span><strong id="s-quizzes">—</strong></div>
+          <div class="panel stat-panel"><span class="stat-label">Избранное</span><strong id="s-favorites">—</strong></div>
+        </div>
+      </section>
+    </main>
+    <footer><span>AI & IT QUIZ TRAINER</span><span>Учись. Проверяй. Развивайся.</span><button class="text-btn" id="open-stats">Статистика</button></footer>
+  </div>
+  <script src="/static/js/app.js"></script>
+</body>
+</html>
