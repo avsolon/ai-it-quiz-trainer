@@ -40,15 +40,10 @@ def load_bank(db: Session) -> int:
 def _shuffle_options(options, correct_answer, wrong_explanations):
     shuffled = list(options)
     random.shuffle(shuffled)
-    old_to_new = {opt["id"]: chr(65 + i) for i, opt in enumerate(shuffled)}
-    new_correct = old_to_new[correct_answer]
     new_wrong = {}
     for old_key, val in wrong_explanations.items():
-        new_key = old_to_new.get(old_key, old_key)
-        new_wrong[new_key] = val
-    for opt in shuffled:
-        opt["id"] = old_to_new[opt["id"]]
-    return shuffled, new_correct, new_wrong
+        new_wrong[old_key] = val
+    return shuffled, correct_answer, new_wrong
 
 def question_to_public(q: Question, reveal: bool = False) -> dict:
     options = json.loads(q.options_json)
