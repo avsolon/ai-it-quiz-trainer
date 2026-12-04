@@ -1,0 +1,1320 @@
+{
+  "category": "history",
+  "subcategory": "pre-history",
+  "difficulty": "junior",
+  "type": "history",
+  "question": "Кто разработал концепцию Аналитической машины — механического предшественника современных компьютеров?",
+  "options": [
+    { "id": "A", "text": "Чарльз Бэббидж" },
+    { "id": "B", "text": "Алан Тьюринг" },
+    { "id": "C", "text": "Джон фон Нейман" },
+    { "id": "D", "text": "Тим Бернерс-Ли" }
+  ],
+  "correct_answer": "A",
+  "explanation": "Чарльз Бэббидж спроектировал Аналитическую машину в 1830-х годах, заложив концепцию программируемого компьютера.",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: Тьюринг предложил теорию вычислений и тест на интеллект. Правильный ответ — Чарльз Бэббидж.",
+    "C": "Этот вариант не подходит: фон Нейман разработал архитектуру хранения программ. Правильный ответ — Чарльз Бэббидж.",
+    "D": "Этот вариант не подходит: Бернерс-Ли создал World Wide Web. Правильный ответ — Чарльз Бэббидж."
+  },
+  "interesting_fact": "Аналитическая машина так и не была построена при жизни Бэббиджа из-за технических ограничений эпохи.",
+  "source": { "title": "CMU CS History", "url": "http://www.cs.cmu.edu/~15110-s26/practice/unit5/cs-history.html" },
+  "tags": ["history", "babbage"],
+  "id": "HISTORY-0101"
+},
+{
+  "category": "history",
+  "subcategory": "pre-history",
+  "difficulty": "middle",
+  "type": "history",
+  "question": "Для какой задачи была написана первая программа для Аналитической машины?",
+  "options": [
+    { "id": "A", "text": "Вычисление чисел Бернулли" },
+    { "id": "B", "text": "Сортировка чисел" },
+    { "id": "C", "text": "Игра в шахматы" },
+    { "id": "D", "text": "Решение уравнений" }
+  ],
+  "correct_answer": "A",
+  "explanation": "Ада Лавлейс написала первую программу для вычисления чисел Бернулли на Аналитической машине Бэббиджа.",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: сортировка не была первой задачей. Правильный ответ — Вычисление чисел Бернулли.",
+    "C": "Этот вариант не подходит: шахматы появились позже как задача ИИ. Правильный ответ — Вычисление чисел Бернулли.",
+    "D": "Этот вариант не подходит: решение уравнений — слишком общее описание. Правильный ответ — Вычисление чисел Бернулли."
+  },
+  "interesting_fact": "Ада Лавлейс считается первым программистом в истории.",
+  "source": { "title": "CMU CS History", "url": "http://www.cs.cmu.edu/~15110-s26/practice/unit5/cs-history.html" },
+  "tags": ["history", "lovelace"],
+  "id": "HISTORY-0102"
+},
+{
+  "category": "history",
+  "subcategory": "ai-birth",
+  "difficulty": "junior",
+  "type": "history",
+  "question": "В каком году Алан Тьюринг предложил свой знаменитый тест на машинный интеллект?",
+  "options": [
+    { "id": "A", "text": "1950" },
+    { "id": "B", "text": "1956" },
+    { "id": "C", "text": "1943" },
+    { "id": "D", "text": "1969" }
+  ],
+  "correct_answer": "A",
+  "explanation": "Тьюринг опубликовал статью «Computing Machinery and Intelligence» в 1950 году, где предложил имитационную игру.",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: 1956 — год Дартмутской конференции. Правильный ответ — 1950.",
+    "C": "Этот вариант не подходит: 1943 — работа Маккаллока и Питтса о нейронах. Правильный ответ — 1950.",
+    "D": "Этот вариант не подходит: 1969 — книга «Perceptrons». Правильный ответ — 1950."
+  },
+  "interesting_fact": "Термин «Turing Test» стал общеупотребительным позже, сам Тьюринг называл это «imitation game».",
+  "source": { "title": "AI History Quiz", "url": "https://www.proprofs.com/quiz-school/quizzes/pp-artificial-intelligence-history-quiz" },
+  "tags": ["history", "turing"],
+  "id": "HISTORY-0103"
+},
+{
+  "category": "history",
+  "subcategory": "ai-birth",
+  "difficulty": "junior",
+  "type": "history",
+  "question": "Кто предложил термин «artificial intelligence» на конференции в Дартмуте в 1956 году?",
+  "options": [
+    { "id": "A", "text": "Джон Маккарти" },
+    { "id": "B", "text": "Алан Тьюринг" },
+    { "id": "C", "text": "Марвин Минский" },
+    { "id": "D", "text": "Клод Шеннон" }
+  ],
+  "correct_answer": "A",
+  "explanation": "Джон Маккарти организовал Дартмутский семинар и предложил термин «artificial intelligence».",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: Тьюринг не участвовал в Дартмутской конференции. Правильный ответ — Джон Маккарти.",
+    "C": "Этот вариант не подходит: Минский был участником, но термин предложил Маккарти. Правильный ответ — Джон Маккарти.",
+    "D": "Этот вариант не подходит: Шеннон был участником, но не автором термина. Правильный ответ — Джон Маккарти."
+  },
+  "interesting_fact": "Дартмутская конференция считается официальным рождением ИИ как научной дисциплины.",
+  "source": { "title": "Dartmouth AI history", "url": "https://home.dartmouth.edu/about/artificial-intelligence-ai-coined-dartmouth" },
+  "tags": ["history", "dartmouth", "mccarthy"],
+  "id": "HISTORY-0104"
+},
+{
+  "category": "history",
+  "subcategory": "ai-birth",
+  "difficulty": "middle",
+  "type": "history",
+  "question": "Какой язык программирования для ИИ разработал Джон Маккарти в 1958 году?",
+  "options": [
+    { "id": "A", "text": "LISP" },
+    { "id": "B", "text": "PROLOG" },
+    { "id": "C", "text": "Python" },
+    { "id": "D", "text": "Fortran" }
+  ],
+  "correct_answer": "A",
+  "explanation": "LISP стал доминирующим языком для исследований в области ИИ на десятилетия.",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: PROLOG появился позже, в 1970-х. Правильный ответ — LISP.",
+    "C": "Этот вариант не подходит: Python создан в 1990-х. Правильный ответ — LISP.",
+    "D": "Этот вариант не подходит: Fortran — язык для научных вычислений, не ИИ. Правильный ответ — LISP."
+  },
+  "interesting_fact": "LISP остаётся одним из старейших языков программирования, до сих пор используемых.",
+  "source": { "title": "VTU AI History", "url": "https://zenodo.org/records/21965673" },
+  "tags": ["history", "lisp"],
+  "id": "HISTORY-0105"
+},
+{
+  "category": "history",
+  "subcategory": "early-ai",
+  "difficulty": "middle",
+  "type": "history",
+  "question": "Какая программа 1956 года была одной из первых, продемонстрировавших автоматическое доказательство теорем?",
+  "options": [
+    { "id": "A", "text": "Logic Theorist" },
+    { "id": "B", "text": "ELIZA" },
+    { "id": "C", "text": "Deep Blue" },
+    { "id": "D", "text": "GPS" }
+  ],
+  "correct_answer": "A",
+  "explanation": "Logic Theorist, созданный Ньюэллом и Саймоном, доказал теоремы из «Principia Mathematica».",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: ELIZA — чат-бот 1960-х. Правильный ответ — Logic Theorist.",
+    "C": "Этот вариант не подходит: Deep Blue — шахматная программа 1990-х. Правильный ответ — Logic Theorist.",
+    "D": "Этот вариант не подходит: GPS появился позже, в 1959. Правильный ответ — Logic Theorist."
+  },
+  "interesting_fact": "Logic Theorist считается первой программой, реализующей символьное рассуждение.",
+  "source": { "title": "VTU AI History", "url": "https://zenodo.org/records/21965673" },
+  "tags": ["history", "logic-theorist"],
+  "id": "HISTORY-0106"
+},
+{
+  "category": "history",
+  "subcategory": "early-ai",
+  "difficulty": "middle",
+  "type": "history",
+  "question": "Как назывался диалоговый компьютерный собеседник Джозефа Вейценбаума, созданный в 1966 году?",
+  "options": [
+    { "id": "A", "text": "ELIZA" },
+    { "id": "B", "text": "ALPHA" },
+    { "id": "C", "text": "SIRIUS" },
+    { "id": "D", "text": "TURING-2" }
+  ],
+  "correct_answer": "A",
+  "explanation": "ELIZA имитировала диалог, в частности стиль клиент-центрированной психотерапии.",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: ALPHA — не историческая система. Правильный ответ — ELIZA.",
+    "C": "Этот вариант не подходит: SIRIUS — вымышленное название. Правильный ответ — ELIZA.",
+    "D": "Этот вариант не подходит: TURING-2 не существует. Правильный ответ — ELIZA."
+  },
+  "interesting_fact": "Некоторые пользователи приписывали ELIZA больше понимания, чем программа имела — это называется «эффект ELIZA».",
+  "source": { "title": "MIT ELIZA", "url": "https://web.media.mit.edu/~minsky/papers/ComputersCantThink.html" },
+  "tags": ["history", "eliza", "chatbot"],
+  "id": "HISTORY-0107"
+},
+{
+  "category": "history",
+  "subcategory": "early-ai",
+  "difficulty": "advanced",
+  "type": "history",
+  "question": "Кто создал перцептрон — раннюю нейросетевую модель, заложившую основы глубокого обучения?",
+  "options": [
+    { "id": "A", "text": "Фрэнк Розенблатт" },
+    { "id": "B", "text": "Джон Маккарти" },
+    { "id": "C", "text": "Марвин Минский" },
+    { "id": "D", "text": "Джеффри Хинтон" }
+  ],
+  "correct_answer": "A",
+  "explanation": "Фрэнк Розенблатт представил перцептрон в конце 1950-х, заложив фундамент нейросетей.",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: Маккарти работал над символьным ИИ. Правильный ответ — Фрэнк Розенблатт.",
+    "C": "Этот вариант не подходит: Минский критиковал перцептроны в книге 1969 года. Правильный ответ — Фрэнк Розенблатт.",
+    "D": "Этот вариант не подходит: Хинтон — современный исследователь глубокого обучения. Правильный ответ — Фрэнк Розенблатт."
+  },
+  "interesting_fact": "Книга Минского и Пейперта «Perceptrons» (1969) надолго снизила интерес к нейросетям.",
+  "source": { "title": "SUNY Oswego — Roots of AI", "url": "http://cs.oswego.edu/~kgray3/CSC416WorkSite/Lisp/MMChapter1.pdf" },
+  "tags": ["history", "perceptron", "rosenblatt"],
+  "id": "HISTORY-0108"
+},
+{
+  "category": "history",
+  "subcategory": "ai-winter",
+  "difficulty": "middle",
+  "type": "history",
+  "question": "Что стало основной причиной первого «зимы ИИ» (1974–1980)?",
+  "options": [
+    { "id": "A", "text": "Сокращение финансирования после завышенных обещаний и недостигнутых результатов" },
+    { "id": "B", "text": "Запрет на исследования ИИ правительством США" },
+    { "id": "C", "text": "Отсутствие интереса со стороны университетов" },
+    { "id": "D", "text": "Технический сбой во всех компьютерах" }
+  ],
+  "correct_answer": "A",
+  "explanation": "После периода завышенных ожиданий и разочарования DARPA и другие фонды сократили поддержку исследований.",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: полного запрета не было. Правильный ответ — Сокращение финансирования.",
+    "C": "Этот вариант не подходит: университеты проявляли интерес, но не имели ресурсов. Правильный ответ — Сокращение финансирования.",
+    "D": "Этот вариант не подходит: технический сбой не был причиной. Правильный ответ — Сокращение финансирования."
+  },
+  "interesting_fact": "Обе «зимы ИИ» следовали одной схеме: завышенные обещания → разочарование → сокращение финансирования.",
+  "source": { "title": "VTU AI History", "url": "https://zenodo.org/records/21965673" },
+  "tags": ["history", "ai-winter"],
+  "id": "HISTORY-0109"
+},
+{
+  "category": "history",
+  "subcategory": "expert-systems",
+  "difficulty": "middle",
+  "type": "history",
+  "question": "Какая экспертная система DEC 1980 года считается первой коммерчески успешной?",
+  "options": [
+    { "id": "A", "text": "XCON (R1)" },
+    { "id": "B", "text": "MYCIN" },
+    { "id": "C", "text": "DENDRAL" },
+    { "id": "D", "text": "Watson" }
+  ],
+  "correct_answer": "A",
+  "explanation": "XCON, также известная как R1, конфигурировала компьютерные системы DEC и приносила компании экономию.",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: MYCIN — медицинская система, не коммерческая. Правильный ответ — XCON (R1).",
+    "C": "Этот вариант не подходит: DENDRAL — химическая система. Правильный ответ — XCON (R1).",
+    "D": "Этот вариант не подходит: Watson появился в 2011. Правильный ответ — XCON (R1)."
+  },
+  "interesting_fact": "XCON стала символом коммерческого потенциала экспертных систем в 1980-х.",
+  "source": { "title": "AAAI — R1/XCON", "url": "https://www.aaai.org/ojs/index.php/aimagazine/article/view/406" },
+  "tags": ["history", "expert-systems", "xcon"],
+  "id": "HISTORY-0110"
+},
+{
+  "category": "history",
+  "subcategory": "expert-systems",
+  "difficulty": "advanced",
+  "type": "history",
+  "question": "Какой японский проект 1980-х по созданию компьютеров пятого поколения потерпел неудачу и способствовал второй «зиме ИИ»?",
+  "options": [
+    { "id": "A", "text": "FGCS (Fifth Generation Computer Systems)" },
+    { "id": "B", "text": "Project Manhattan" },
+    { "id": "C", "text": "ARPANET" },
+    { "id": "D", "text": "Deep Blue" }
+  ],
+  "correct_answer": "A",
+  "explanation": "Япония потратила около $1 млрд на FGCS, но амбициозные цели не были достигнуты.",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: Манхэттенский проект — создание атомной бомбы. Правильный ответ — FGCS.",
+    "C": "Этот вариант не подходит: ARPANET — сетевой проект. Правильный ответ — FGCS.",
+    "D": "Этот вариант не подходит: Deep Blue — шахматная программа IBM. Правильный ответ — FGCS."
+  },
+  "interesting_fact": "FGCS стала символом разрыва между амбициями и реальными возможностями ИИ того времени.",
+  "source": { "title": "VTU AI History", "url": "https://zenodo.org/records/21965673" },
+  "tags": ["history", "fgcs", "ai-winter"],
+  "id": "HISTORY-0111"
+},
+{
+  "category": "history",
+  "subcategory": "game-ai",
+  "difficulty": "junior",
+  "type": "history",
+  "question": "В каком году IBM Deep Blue победил Гарри Каспарова в матче по шахматам?",
+  "options": [
+    { "id": "A", "text": "1997" },
+    { "id": "B", "text": "1996" },
+    { "id": "C", "text": "2001" },
+    { "id": "D", "text": "1989" }
+  ],
+  "correct_answer": "A",
+  "explanation": "В 1997 году Deep Blue выиграл матч у действующего чемпиона мира Гарри Каспарова.",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: в 1996 Каспаров выиграл матч у более ранней версии. Правильный ответ — 1997.",
+    "C": "Этот вариант не подходит: в 2001 матч не проводился. Правильный ответ — 1997.",
+    "D": "Этот вариант не подходит: в 1989 Deep Blue не существовал. Правильный ответ — 1997."
+  },
+  "interesting_fact": "Матч 1996 года Каспаров выиграл со счётом 4–2, но в 1997 Deep Blue взял реванш.",
+  "source": { "title": "IBM Deep Blue", "url": "https://www.ibm.com/history/deep-blue" },
+  "tags": ["history", "deep-blue", "chess"],
+  "id": "HISTORY-0112"
+},
+{
+  "category": "history",
+  "subcategory": "game-ai",
+  "difficulty": "middle",
+  "type": "history",
+  "question": "Какая система DeepMind победила Ли Седоля в игре го в 2016 году?",
+  "options": [
+    { "id": "A", "text": "AlphaGo" },
+    { "id": "B", "text": "Deep Blue" },
+    { "id": "C", "text": "Watson" },
+    { "id": "D", "text": "MuZero" }
+  ],
+  "correct_answer": "A",
+  "explanation": "AlphaGo победила Ли Седоля со счётом 4–1, что стало прорывом в игре го.",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: Deep Blue играл в шахматы. Правильный ответ — AlphaGo.",
+    "C": "Этот вариант не подходит: Watson играл в Jeopardy!. Правильный ответ — AlphaGo.",
+    "D": "Этот вариант не подходит: MuZero появился позже. Правильный ответ — AlphaGo."
+  },
+  "interesting_fact": "Ход 37 во второй партии стал знаменитым и удивил экспертов по го.",
+  "source": { "title": "Nature — Mastering Go", "url": "https://www.nature.com/articles/nature16961" },
+  "tags": ["history", "alphago", "go"],
+  "id": "HISTORY-0113"
+},
+{
+  "category": "history",
+  "subcategory": "game-ai",
+  "difficulty": "advanced",
+  "type": "history",
+  "question": "Почему победа AlphaGo над Ли Седолем считается более сложным достижением, чем победа Deep Blue над Каспаровым?",
+  "options": [
+    { "id": "A", "text": "Го имеет огромное число позиций (~10^170), что исключает brute-force и требует глубокого обучения" },
+    { "id": "B", "text": "Ли Седоль был сильнее Каспарова" },
+    { "id": "C", "text": "AlphaGo работала на квантовом компьютере" },
+    { "id": "D", "text": "Deep Blue использовал нейросети" }
+  ],
+  "correct_answer": "A",
+  "explanation": "В шахматах brute-force с оценкой позиции возможен; в го пространство поиска слишком велико, нужны нейросети и обучение с подкреплением.",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: сравнивать игроков некорректно. Правильный ответ — Огромное пространство поиска в го.",
+    "C": "Этот вариант не подходит: AlphaGo не использовала квантовый компьютер. Правильный ответ — Огромное пространство поиска в го.",
+    "D": "Этот вариант не подходит: Deep Blue не использовал нейросети. Правильный ответ — Огромное пространство поиска в го."
+  },
+  "interesting_fact": "AlphaGo сочетала глубокие нейросети с поиском по дереву Монте-Карло.",
+  "source": { "title": "VTU AI History", "url": "https://zenodo.org/records/21965673" },
+  "tags": ["history", "alphago", "deep-learning"],
+  "id": "HISTORY-0114"
+},
+{
+  "category": "history",
+  "subcategory": "nlp",
+  "difficulty": "middle",
+  "type": "history",
+  "question": "Какая модель Google 2018 года произвела революцию в NLP, используя двунаправленное обучение?",
+  "options": [
+    { "id": "A", "text": "BERT" },
+    { "id": "B", "text": "GPT-1" },
+    { "id": "C", "text": "Word2Vec" },
+    { "id": "D", "text": "ELMo" }
+  ],
+  "correct_answer": "A",
+  "explanation": "BERT (Bidirectional Encoder Representations from Transformers) показал рекордные результаты во многих NLP-задачах.",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: GPT-1 также важен, но BERT был прорывом Google 2018. Правильный ответ — BERT.",
+    "C": "Этот вариант не подходит: Word2Vec появился раньше, в 2013. Правильный ответ — BERT.",
+    "D": "Этот вариант не подходит: ELMo — 2018, но BERT стал более значимым. Правильный ответ — BERT."
+  },
+  "interesting_fact": "BERT и GPT — разные архитектуры: BERT двунаправленный, GPT — авторегрессионный.",
+  "source": { "title": "VTU AI History", "url": "https://zenodo.org/records/21965673" },
+  "tags": ["history", "bert", "nlp"],
+  "id": "HISTORY-0115"
+},
+{
+  "category": "history",
+  "subcategory": "computing",
+  "difficulty": "junior",
+  "type": "history",
+  "question": "Кто считается «отцом современного компьютера» за концепцию машины с хранимой программой?",
+  "options": [
+    { "id": "A", "text": "Джон фон Нейман" },
+    { "id": "B", "text": "Чарльз Бэббидж" },
+    { "id": "C", "text": "Блез Паскаль" },
+    { "id": "D", "text": "Готфрид Лейбниц" }
+  ],
+  "correct_answer": "A",
+  "explanation": "Архитектура фон Неймана с хранимой программой стала основой几乎所有 современных компьютеров.",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: Бэббидж — предшественник, но не автор архитектуры. Правильный ответ — Джон фон Нейман.",
+    "C": "Этот вариант не подходит: Паскаль создал механический калькулятор. Правильный ответ — Джон фон Нейман.",
+    "D": "Этот вариант не подходит: Лейбниц работал над двоичной системой. Правильный ответ — Джон фон Нейман."
+  },
+  "interesting_fact": "Идея хранимой программы позволяет компьютеру быть универсальным, а не специализированным.",
+  "source": { "title": "MGU Question Bank", "url": "https://www.mgu.ac.in/uploads/syllabus/MCQ%20ENGLISH-LITEATURE%20&%20INFORMATICS.pdf" },
+  "tags": ["history", "von-neumann"],
+  "id": "HISTORY-0116"
+},
+{
+  "category": "history",
+  "subcategory": "computing",
+  "difficulty": "middle",
+  "type": "history",
+  "question": "Что было революционного в ENIAC (1945)?",
+  "options": [
+    { "id": "A", "text": "Первый электронный компьютер общего назначения" },
+    { "id": "B", "text": "Первый персональный компьютер" },
+    { "id": "C", "text": "Первый ноутбук" },
+    { "id": "D", "text": "Первый интернет-сервер" }
+  ],
+  "correct_answer": "A",
+  "explanation": "ENIAC был первым полностью электронным компьютером общего назначения, хотя для перепрограммирования требовалась перепроводка.",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: персональные компьютеры появились в 1970-х. Правильный ответ — Первый электронный компьютер общего назначения.",
+    "C": "Этот вариант не подходит: ноутбуки появились позже. Правильный ответ — Первый электронный компьютер общего назначения.",
+    "D": "Этот вариант не подходит: интернет-серверы — намного позже. Правильный ответ — Первый электронный компьютер общего назначения."
+  },
+  "interesting_fact": "ENIAC весил около 27 тонн и занимал целую комнату.",
+  "source": { "title": "CMU CS History", "url": "http://www.cs.cmu.edu/~15110-s26/practice/unit5/cs-history.html" },
+  "tags": ["history", "eniac"],
+  "id": "HISTORY-0117"
+},
+{
+  "category": "history",
+  "subcategory": "computing",
+  "difficulty": "middle",
+  "type": "history",
+  "question": "Какое изобретение сделало возможным создание второго поколения компьютеров?",
+  "options": [
+    { "id": "A", "text": "Транзистор" },
+    { "id": "B", "text": "Электронная лампа" },
+    { "id": "C", "text": "Перфокарта" },
+    { "id": "D", "text": "Механическое реле" }
+  ],
+  "correct_answer": "A",
+  "explanation": "Транзисторы заменили громоздкие и ненадёжные электронные лампы, сделав компьютеры меньше и надёжнее.",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: лампы использовались в первом поколении. Правильный ответ — Транзистор.",
+    "C": "Этот вариант не подходит: перфокарты — способ ввода данных. Правильный ответ — Транзистор.",
+    "D": "Этот вариант не подходит: реле использовались в электромеханических машинах. Правильный ответ — Транзистор."
+  },
+  "interesting_fact": "Транзистор был изобретён в Bell Labs в 1947 году, а компьютеры на его основе появились в конце 1950-х.",
+  "source": { "title": "MGU Question Bank", "url": "https://www.mgu.ac.in/uploads/syllabus/MCQ%20ENGLISH-LITEATURE%20&%20INFORMATICS.pdf" },
+  "tags": ["history", "transistor"],
+  "id": "HISTORY-0118"
+},
+{
+  "category": "history",
+  "subcategory": "computing",
+  "difficulty": "advanced",
+  "type": "history",
+  "question": "Кто сформулировал закон, согласно которому число транзисторов на кристалле удваивается примерно каждые два года?",
+  "options": [
+    { "id": "A", "text": "Гордон Мур" },
+    { "id": "B", "text": "Роберт Нойс" },
+    { "id": "C", "text": "Джек Килби" },
+    { "id": "D", "text": "Энди Гроув" }
+  ],
+  "correct_answer": "A",
+  "explanation": "Закон Мура, сформулированный в 1965 году, описывал экспоненциальный рост числа транзисторов.",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: Нойс соучредитель Intel, но не автор закона. Правильный ответ — Гордон Мур.",
+    "C": "Этот вариант не подходит: Килби — изобретатель интегральной схемы. Правильный ответ — Гордон Мур.",
+    "D": "Этот вариант не подходит: Гроув — бывший CEO Intel. Правильный ответ — Гордон Мур."
+  },
+  "interesting_fact": "В 2010-х темпы замедлились, и закон Мура перестал быть точным.",
+  "source": { "title": "MGU Question Bank", "url": "https://www.mgu.ac.in/uploads/syllabus/MCQ%20ENGLISH-LITEATURE%20&%20INFORMATICS.pdf" },
+  "tags": ["history", "moore-law"],
+  "id": "HISTORY-0119"
+},
+{
+  "category": "history",
+  "subcategory": "computing",
+  "difficulty": "middle",
+  "type": "history",
+  "question": "Какой компьютер 1975 года считается одним из первых персональных компьютеров?",
+  "options": [
+    { "id": "A", "text": "Altair 8800" },
+    { "id": "B", "text": "Apple II" },
+    { "id": "C", "text": "IBM PC" },
+    { "id": "D", "text": "Macintosh" }
+  ],
+  "correct_answer": "A",
+  "explanation": "Altair 8800, появившийся на обложке Popular Electronics, вдохновил многих энтузиастов, включая Билла Гейтса и Пола Аллена.",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: Apple II (1977) был первым массово успешным, но не первым. Правильный ответ — Altair 8800.",
+    "C": "Этот вариант не подходит: IBM PC вышел в 1981. Правильный ответ — Altair 8800.",
+    "D": "Этот вариант не подходит: Macintosh появился в 1984. Правильный ответ — Altair 8800."
+  },
+  "interesting_fact": "Для Altair 8800 Microsoft написал свой первый продукт — интерпретатор BASIC.",
+  "source": { "title": "ProProfs Computing History", "url": "https://www.proprofs.com/quiz-school/quizzes/pp-computing-history-hardware-software-ai" },
+  "tags": ["history", "altair", "pc"],
+  "id": "HISTORY-0120"
+},
+{
+  "category": "history",
+  "subcategory": "internet",
+  "difficulty": "middle",
+  "type": "history",
+  "question": "Что изначально представлял собой ARPANET?",
+  "options": [
+    { "id": "A", "text": "Правительственный исследовательский проект" },
+    { "id": "B", "text": "Коммерческий интернет-провайдер" },
+    { "id": "C", "text": "Социальная сеть" },
+    { "id": "D", "text": "Университетская Wi-Fi сеть" }
+  ],
+  "correct_answer": "A",
+  "explanation": "ARPANET был проектом DARPA (Министерство обороны США) и стал основой современного интернета.",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: коммерческие провайдеры появились позже. Правильный ответ — Правительственный исследовательский проект.",
+    "C": "Этот вариант не подходит: социальные сети — гораздо позже. Правильный ответ — Правительственный исследовательский проект.",
+    "D": "Этот вариант не подходит: Wi-Fi появился в 1990-х. Правильный ответ — Правительственный исследовательский проект."
+  },
+  "interesting_fact": "Первое сообщение по ARPANET было отправлено в 1969 году и представляло собой «LO» (система упала на «LOGIN»).",
+  "source": { "title": "CMU CS History", "url": "http://www.cs.cmu.edu/~15110-s26/practice/unit5/cs-history.html" },
+  "tags": ["history", "arpanet", "internet"],
+  "id": "HISTORY-0121"
+},
+{
+  "category": "history",
+  "subcategory": "internet",
+  "difficulty": "junior",
+  "type": "history",
+  "question": "Кто предложил World Wide Web в CERN в 1989 году?",
+  "options": [
+    { "id": "A", "text": "Тим Бернерс-Ли" },
+    { "id": "B", "text": "Винт Серф" },
+    { "id": "C", "text": "Линус Торвальдс" },
+    { "id": "D", "text": "Деннис Ритчи" }
+  ],
+  "correct_answer": "A",
+  "explanation": "Тим Бернерс-Ли предложил систему гипертекстовых документов, доступных через интернет.",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: Серф — один из создателей TCP/IP. Правильный ответ — Тим Бернерс-Ли.",
+    "C": "Этот вариант не подходит: Торвальдс создал Linux. Правильный ответ — Тим Бернерс-Ли.",
+    "D": "Этот вариант не подходит: Ритчи создал язык C. Правильный ответ — Тим Бернерс-Ли."
+  },
+  "interesting_fact": "Интернет и Web — не одно и то же: Web работает поверх интернета.",
+  "source": { "title": "CERN — Birth of the Web", "url": "https://home.cern/science/computing/birth-web" },
+  "tags": ["history", "web", "berners-lee"],
+  "id": "HISTORY-0122"
+},
+{
+  "category": "history",
+  "subcategory": "internet",
+  "difficulty": "advanced",
+  "type": "history",
+  "question": "Какие два протокола/технологии сделали интернет широкодоступным для обычных пользователей?",
+  "options": [
+    { "id": "A", "text": "TCP/IP и HTML" },
+    { "id": "B", "text": "Bluetooth и Wi-Fi" },
+    { "id": "C", "text": "USB и HDMI" },
+    { "id": "D", "text": "DNS и FTP" }
+  ],
+  "correct_answer": "A",
+  "explanation": "TCP/IP обеспечил передачу данных между сетями, а HTML — создание веб-страниц.",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: Bluetooth и Wi-Fi появились позже и не являются основой интернета. Правильный ответ — TCP/IP и HTML.",
+    "C": "Этот вариант не подходит: USB и HDMI — интерфейсы для периферии. Правильный ответ — TCP/IP и HTML.",
+    "D": "Этот вариант не подходит: DNS и FTP важны, но не сделали Web доступным. Правильный ответ — TCP/IP и HTML."
+  },
+  "interesting_fact": "TCP/IP был принят как стандарт ARPANET 1 января 1983 года.",
+  "source": { "title": "CMU CS History", "url": "http://www.cs.cmu.edu/~15110-s26/practice/unit5/cs-history.html" },
+  "tags": ["history", "tcp-ip", "html"],
+  "id": "HISTORY-0123"
+},
+{
+  "category": "history",
+  "subcategory": "women-in-computing",
+  "difficulty": "middle",
+  "type": "history",
+  "question": "Кого считают «первым программистом» за работу над Аналитической машиной?",
+  "options": [
+    { "id": "A", "text": "Ада Лавлейс" },
+    { "id": "B", "text": "Грейс Хоппер" },
+    { "id": "C", "text": "Ада Бэббидж" },
+    { "id": "D", "text": "Фиона Макинтош" }
+  ],
+  "correct_answer": "A",
+  "explanation": "Ада Лавлейс написала первую программу и предвидела потенциал вычислений за пределами арифметики.",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: Хоппер работала над компиляторами в XX веке. Правильный ответ — Ада Лавлейс.",
+    "C": "Этот вариант не подходит: Ада Бэббидж — не историческое имя. Правильный ответ — Ада Лавлейс.",
+    "D": "Этот вариант не подходит: Фиона Макинтош — вымышленное имя. Правильный ответ — Ада Лавлейс."
+  },
+  "interesting_fact": "В честь Ады Лавлейс назван язык программирования Ada.",
+  "source": { "title": "StIAmmtisch Quiz", "url": "https://forge.apps.education.fr/dane_strasbourg/stiammtisch/-/blob/a376c63e3a2c07db3ecfbe8775e7cbefc0a9b01c/QR_1.md" },
+  "tags": ["history", "lovelace", "women"],
+  "id": "HISTORY-0124"
+},
+{
+  "category": "history",
+  "subcategory": "women-in-computing",
+  "difficulty": "advanced",
+  "type": "history",
+  "question": "Какой язык программирования связан с ранней работой Грейс Хоппер над компиляторами?",
+  "options": [
+    { "id": "A", "text": "FLOW-MATIC" },
+    { "id": "B", "text": "Python" },
+    { "id": "C", "text": "Java" },
+    { "id": "D", "text": "HTML" }
+  ],
+  "correct_answer": "A",
+  "explanation": "Грейс Хоппер работала над FLOW-MATIC, который повлиял на создание COBOL.",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: Python создан в 1990-х. Правильный ответ — FLOW-MATIC.",
+    "C": "Этот вариант не подходит: Java появилась в 1990-х. Правильный ответ — FLOW-MATIC.",
+    "D": "Этот вариант не подходит: HTML — язык разметки, не компиляторов. Правильный ответ — FLOW-MATIC."
+  },
+  "interesting_fact": "Хоппер также популяризировала термин «отладка» (debugging) после обнаружения мотылька в реле.",
+  "source": { "title": "Computer History Museum — Grace Hopper", "url": "https://www.computerhistory.org/fellowawards/hall/grace-hopper/" },
+  "tags": ["history", "hopper", "cobol"],
+  "id": "HISTORY-0125"
+},
+{
+  "category": "history",
+  "subcategory": "ai-milestones",
+  "difficulty": "middle",
+  "type": "history",
+  "question": "Какая система IBM победила чемпионов телевикторины Jeopardy! в 2011 году?",
+  "options": [
+    { "id": "A", "text": "Watson" },
+    { "id": "B", "text": "Deep Blue" },
+    { "id": "C", "text": "Shoebox" },
+    { "id": "D", "text": "HAL 9000" }
+  ],
+  "correct_answer": "A",
+  "explanation": "IBM Watson победил Кена Дженнингса и Брэда Раттера в телевизионном матче.",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: Deep Blue играл в шахматы. Правильный ответ — Watson.",
+    "C": "Этот вариант не подходит: Shoebox — ранняя система распознавания речи. Правильный ответ — Watson.",
+    "D": "Этот вариант не подходит: HAL 9000 — вымышленный ИИ из фильма. Правильный ответ — Watson."
+  },
+  "interesting_fact": "Watson использовал NLP и извлечение ответов из большого корпуса данных.",
+  "source": { "title": "IBM Watson Jeopardy", "url": "https://www.ibm.com/history/watson-jeopardy" },
+  "tags": ["history", "watson", "jeopardy"],
+  "id": "HISTORY-0126"
+},
+{
+  "category": "history",
+  "subcategory": "ai-milestones",
+  "difficulty": "advanced",
+  "type": "history",
+  "question": "Какое событие 2012 года стало поворотным для глубокого обучения в компьютерном зрении?",
+  "options": [
+    { "id": "A", "text": "Победа AlexNet на ImageNet" },
+    { "id": "B", "text": "Появление языка C" },
+    { "id": "C", "text": "Запуск спутника" },
+    { "id": "D", "text": "Стандарт HTML5" }
+  ],
+  "correct_answer": "A",
+  "explanation": "AlexNet значительно улучшила результаты ImageNet, показав эффективность глубоких CNN и GPU-обучения.",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: C появился в 1970-х. Правильный ответ — Победа AlexNet.",
+    "C": "Этот вариант не подходит: спутник запущен в 1957. Правильный ответ — Победа AlexNet.",
+    "D": "Этот вариант не подходит: HTML5 не связан с глубоким обучением. Правильный ответ — Победа AlexNet."
+  },
+  "interesting_fact": "AlexNet была разработана Алексеем Крижевским, Ильёй Суцкевером и Джеффри Хинтоном.",
+  "source": { "title": "AlexNet paper", "url": "https://papers.nips.cc/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html" },
+  "tags": ["history", "alexnet", "deep-learning"],
+  "id": "HISTORY-0127"
+},
+{
+  "category": "history",
+  "subcategory": "ai-winter",
+  "difficulty": "middle",
+  "type": "history",
+  "question": "Что общего у обеих «зим ИИ»?",
+  "options": [
+    { "id": "A", "text": "Завышенные ожидания, разочарование и сокращение финансирования" },
+    { "id": "B", "text": "Полный запрет на исследования ИИ" },
+    { "id": "C", "text": "Отсутствие интереса у военных" },
+    { "id": "D", "text": "Технические сбои во всех компьютерах" }
+  ],
+  "correct_answer": "A",
+  "explanation": "Обе зимы следовали паттерну: амбициозные обещания → недостижение целей → потеря финансирования.",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: полного запрета не было. Правильный ответ — Завышенные ожидания и сокращение финансирования.",
+    "C": "Этот вариант не подходит: военные были среди основных заказчиков. Правильный ответ — Завышенные ожидания и сокращение финансирования.",
+    "D": "Этот вариант не подходит: технические сбои не были причиной. Правильный ответ — Завышенные ожидания и сокращение финансирования."
+  },
+  "interesting_fact": "Первый зимний период длился примерно с 1974 по 1980, второй — с конца 1980-х до начала 1990-х.",
+  "source": { "title": "VTU AI History", "url": "https://zenodo.org/records/21965673" },
+  "tags": ["history", "ai-winter"],
+  "id": "HISTORY-0128"
+},
+{
+  "category": "history",
+  "subcategory": "early-ai",
+  "difficulty": "advanced",
+  "type": "history",
+  "question": "Что такое «физическая символьная система» в гипотезе Ньюэлла и Саймона?",
+  "options": [
+    { "id": "A", "text": "Система, способная к общему интеллектуальному поведению через манипуляцию символами" },
+    { "id": "B", "text": "Компьютер без памяти" },
+    { "id": "C", "text": "Нейросеть с физическими весами" },
+    { "id": "D", "text": "Робот с сенсорами" }
+  ],
+  "correct_answer": "A",
+  "explanation": "Гипотеза утверждает, что физическая символьная система необходима и достаточна для общего интеллекта.",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: система требует памяти для символов. Правильный ответ — Манипуляция символами для интеллекта.",
+    "C": "Этот вариант не подходит: это символьный, а не нейросетевой подход. Правильный ответ — Манипуляция символами для интеллекта.",
+    "D": "Этот вариант не подходит: сенсоры не обязательны для символьной системы. Правильный ответ — Манипуляция символами для интеллекта."
+  },
+  "interesting_fact": "Гипотеза была центральной для символьного ИИ и позже оспаривалась субсимвольными подходами.",
+  "source": { "title": "Hugging Face AI Dataset", "url": "https://huggingface.co/datasets/Ketan8010/AI" },
+  "tags": ["history", "symbolic-ai", "newell-simon"],
+  "id": "HISTORY-0129"
+},
+{
+  "category": "history",
+  "subcategory": "early-ai",
+  "difficulty": "middle",
+  "type": "history",
+  "question": "Для чего был разработан General Problem Solver (GPS) Ньюэлла и Саймона?",
+  "options": [
+    { "id": "A", "text": "Для имитации человеческих протоколов решения задач" },
+    { "id": "B", "text": "Для игры в шахматы" },
+    { "id": "C", "text": "Для перевода текстов" },
+    { "id": "D", "text": "Для управления роботами" }
+  ],
+  "correct_answer": "A",
+  "explanation": "GPS был разработан для имитации того, как люди решают задачи, а не для конкретной предметной области.",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: шахматы — отдельная задача. Правильный ответ — Имитация человеческого решения задач.",
+    "C": "Этот вариант не подходит: перевод не был целью GPS. Правильный ответ — Имитация человеческого решения задач.",
+    "D": "Этот вариант не подходит: управление роботами не было целью. Правильный ответ — Имитация человеческого решения задач."
+  },
+  "interesting_fact": "GPS считается первой программой, реализующей подход «thinking humanly».",
+  "source": { "title": "Hugging Face AI Dataset", "url": "https://huggingface.co/datasets/Ketan8010/AI" },
+  "tags": ["history", "gps"],
+  "id": "HISTORY-0130"
+},
+{
+  "category": "history",
+  "subcategory": "computing",
+  "difficulty": "advanced",
+  "type": "history",
+  "question": "Какой микропроцессор 1971 года стал первым коммерчески доступным?",
+  "options": [
+    { "id": "A", "text": "Intel 4004" },
+    { "id": "B", "text": "Intel 8080" },
+    { "id": "C", "text": "Intel 8008" },
+    { "id": "D", "text": "Motorola 68000" }
+  ],
+  "correct_answer": "A",
+  "explanation": "Intel 4004 был первым коммерческим микропроцессором, предназначенным для калькулятора.",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: 8080 вышел в 1974. Правильный ответ — Intel 4004.",
+    "C": "Этот вариант не подходит: 8008 появился в 1972. Правильный ответ — Intel 4004.",
+    "D": "Этот вариант не подходит: Motorola 68000 — конец 1970-х. Правильный ответ — Intel 4004."
+  },
+  "interesting_fact": "Intel 4004 содержал около 2300 транзисторов.",
+  "source": { "title": "Google Question Bank", "url": "https://drive.usercontent.google.com/u/0/uc?id=1mZ_xjzHXqzbblbMHK4O43C7Dc9zzxi5R" },
+  "tags": ["history", "microprocessor", "intel"],
+  "id": "HISTORY-0131"
+},
+{
+  "category": "history",
+  "subcategory": "computing",
+  "difficulty": "middle",
+  "type": "history",
+  "question": "Что такое «Мать всех демо» (The Mother of All Demos) 1968 года?",
+  "options": [
+    { "id": "A", "text": "Презентация Дугласа Энгельбарта, показавшая мышь, гипертекст и видеоконференции" },
+    { "id": "B", "text": "Первая демонстрация Apple II" },
+    { "id": "C", "text": "Запуск Windows 95" },
+    { "id": "D", "text": "Первый выход в интернет" }
+  ],
+  "correct_answer": "A",
+  "explanation": "Энгельбарт представил концепции, которые стали основой современного персонального компьютинга.",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: Apple II вышел в 1977. Правильный ответ — Презентация Энгельбарта.",
+    "C": "Этот вариант не подходит: Windows 95 — гораздо позже. Правильный ответ — Презентация Энгельбарта.",
+    "D": "Этот вариант не подходит: это не первый выход в интернет. Правильный ответ — Презентация Энгельбарта."
+  },
+  "interesting_fact": "Демонстрация длилась около 90 минут и произвела огромное впечатление на индустрию.",
+  "source": { "title": "CMU CS History", "url": "http://www.cs.cmu.edu/~15110-s26/practice/unit5/cs-history.html" },
+  "tags": ["history", "engelbart", "demo"],
+  "id": "HISTORY-0132"
+},
+{
+  "category": "history",
+  "subcategory": "ai-concepts",
+  "difficulty": "advanced",
+  "type": "history",
+  "question": "Кто ввёл понятие «suitcase word» (слово-чемодан) применительно к термину «интеллект»?",
+  "options": [
+    { "id": "A", "text": "Марвин Минский" },
+    { "id": "B", "text": "Джон Маккарти" },
+    { "id": "C", "text": "Алан Тьюринг" },
+    { "id": "D", "text": "Герберт Саймон" }
+  ],
+  "correct_answer": "A",
+  "explanation": "Минский использовал этот термин, чтобы показать, что «интеллект» содержит множество разных значений.",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: Маккарти ввёл термин «ИИ», а не «suitcase word». Правильный ответ — Марвин Минский.",
+    "C": "Этот вариант не подходит: Тьюринг работал над тестом, а не терминологией. Правильный ответ — Марвин Минский.",
+    "D": "Этот вариант не подходит: Саймон работал над GPS и символьными системами. Правильный ответ — Марвин Минский."
+  },
+  "interesting_fact": "Минский также был соавтором книги «Perceptrons», которая затормозила развитие нейросетей.",
+  "source": { "title": "SUNY Oswego — Roots of AI", "url": "http://cs.oswego.edu/~kgray3/CSC416WorkSite/Lisp/MMChapter1.pdf" },
+  "tags": ["history", "minsky", "terminology"],
+  "id": "HISTORY-0133"
+},
+{
+  "category": "history",
+  "subcategory": "ai-birth",
+  "difficulty": "junior",
+  "type": "history",
+  "question": "Кто из перечисленных считается «отцом искусственного интеллекта»?",
+  "options": [
+    { "id": "A", "text": "Джон Маккарти" },
+    { "id": "B", "text": "Алан Тьюринг" },
+    { "id": "C", "text": "Марвин Минский" },
+    { "id": "D", "text": "Клод Шеннон" }
+  ],
+  "correct_answer": "A",
+  "explanation": "Джон Маккарти предложил термин «artificial intelligence» и организовал Дартмутскую конференцию.",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: Тьюринг — пионер теории вычислений и теста на интеллект. Правильный ответ — Джон Маккарти.",
+    "C": "Этот вариант не подходит: Минский — соучредитель MIT AI Lab. Правильный ответ — Джон Маккарти.",
+    "D": "Этот вариант не подходит: Шеннон — основатель теории информации. Правильный ответ — Джон Маккарти."
+  },
+  "interesting_fact": "Маккарти также создал язык LISP и ввёл термин «time-sharing».",
+  "source": { "title": "ProProfs AI History Quiz", "url": "https://www.proprofs.com/quiz-school/quizzes/pp-artificial-intelligence-history-quiz" },
+  "tags": ["history", "mccarthy"],
+  "id": "HISTORY-0134"
+},
+{
+  "category": "history",
+  "subcategory": "ai-birth",
+  "difficulty": "middle",
+  "type": "history",
+  "question": "Что произошло на конференции в Дартмуте в 1956 году?",
+  "options": [
+    { "id": "A", "text": "Было официально положено начало ИИ как научной дисциплине" },
+    { "id": "B", "text": "Был представлен первый персональный компьютер" },
+    { "id": "C", "text": "Deep Blue победил Каспарова" },
+    { "id": "D", "text": "Была создана Всемирная паутина" }
+  ],
+  "correct_answer": "A",
+  "explanation": "Дартмутский семинар собрал исследователей и дал название новой области — искусственный интеллект.",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: ПК появились в 1970-х. Правильный ответ — Начало ИИ как дисциплины.",
+    "C": "Этот вариант не подходит: Deep Blue — 1997. Правильный ответ — Начало ИИ как дисциплины.",
+    "D": "Этот вариант не подходит: Web создан в 1989. Правильный ответ — Начало ИИ как дисциплины."
+  },
+  "interesting_fact": "Организаторами были Джон Маккарти, Марвин Минский, Натаниэль Рочестер и Клод Шеннон.",
+  "source": { "title": "ReadTheory AI History", "url": "https://readtheory.org/teacher-worksheets/story/journey-through-the-history-of-artificial-intelligence-25263/" },
+  "tags": ["history", "dartmouth"],
+  "id": "HISTORY-0135"
+},
+{
+  "category": "history",
+  "subcategory": "game-ai",
+  "difficulty": "middle",
+  "type": "history",
+  "question": "Какая программа Артура Сэмюэла 1952 года училась играть в шашки?",
+  "options": [
+    { "id": "A", "text": "Программа для шашек" },
+    { "id": "B", "text": "Logic Theorist" },
+    { "id": "C", "text": "ELIZA" },
+    { "id": "D", "text": "GPS" }
+  ],
+  "correct_answer": "A",
+  "explanation": "Сэмюэл создал самообучающуюся программу для шашек, которая улучшалась с опытом.",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: Logic Theorist доказывал теоремы. Правильный ответ — Программа для шашек.",
+    "C": "Этот вариант не подходит: ELIZA — чат-бот. Правильный ответ — Программа для шашек.",
+    "D": "Этот вариант не подходит: GPS решал общие задачи. Правильный ответ — Программа для шашек."
+  },
+  "interesting_fact": "Сэмюэл также ввёл термин «machine learning» в 1959 году.",
+  "source": { "title": "VTU AI History", "url": "https://zenodo.org/records/21965673" },
+  "tags": ["history", "samuel", "checkers"],
+  "id": "HISTORY-0136"
+},
+{
+  "category": "history",
+  "subcategory": "ai-concepts",
+  "difficulty": "advanced",
+  "type": "history",
+  "question": "Кто разработал теорию байесовских сетей, важную для представления неопределённости в ИИ?",
+  "options": [
+    { "id": "A", "text": "Джуда Перл" },
+    { "id": "B", "text": "Джеффри Хинтон" },
+    { "id": "C", "text": "Ян Лекун" },
+    { "id": "D", "text": "Юрген Шмидхубер" }
+  ],
+  "correct_answer": "A",
+  "explanation": "Джуда Перл разработал байесовские сети в 1980-х, за что получил премию Тьюринга.",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: Хинтон — пионер глубокого обучения. Правильный ответ — Джуда Перл.",
+    "C": "Этот вариант не подходит: Лекун — создатель CNN. Правильный ответ — Джуда Перл.",
+    "D": "Этот вариант не подходит: Шмидхубер — исследователь рекуррентных сетей. Правильный ответ — Джуда Перл."
+  },
+  "interesting_fact": "Байесовские сети позволяют эффективно представлять вероятностные зависимости.",
+  "source": { "title": "Hugging Face AI Dataset", "url": "https://huggingface.co/datasets/Ketan8010/AI" },
+  "tags": ["history", "pearl", "bayesian-networks"],
+  "id": "HISTORY-0137"
+},
+{
+  "category": "history",
+  "subcategory": "computing",
+  "difficulty": "middle",
+  "type": "history",
+  "question": "Кто написал ядро Linux?",
+  "options": [
+    { "id": "A", "text": "Линус Торвальдс" },
+    { "id": "B", "text": "Ричард Столлман" },
+    { "id": "C", "text": "Клод Шеннон" },
+    { "id": "D", "text": "Кен Томпсон" }
+  ],
+  "correct_answer": "A",
+  "explanation": "Линус Торвальдс начал разработку ядра Linux в 1991 году.",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: Столлман — основатель движения свободного ПО. Правильный ответ — Линус Торвальдс.",
+    "C": "Этот вариант не подходит: Шеннон — теория информации. Правильный ответ — Линус Торвальдс.",
+    "D": "Этот вариант не подходит: Томпсон — соавтор Unix. Правильный ответ — Линус Торвальдс."
+  },
+  "interesting_fact": "Linux стал одним из самых успешных проектов open-source.",
+  "source": { "title": "MGU Question Bank", "url": "https://www.mgu.ac.in/uploads/syllabus/MCQ%20ENGLISH-LITEATURE%20&%20INFORMATICS.pdf" },
+  "tags": ["history", "linux", "torvalds"],
+  "id": "HISTORY-0138"
+},
+{
+  "category": "history",
+  "subcategory": "ai-concepts",
+  "difficulty": "advanced",
+  "type": "history",
+  "question": "Какая книга Минского и Пейперта 1969 года критиковала перцептроны и способствовала снижению интереса к нейросетям?",
+  "options": [
+    { "id": "A", "text": "Perceptrons" },
+    { "id": "B", "text": "Computing Machinery and Intelligence" },
+    { "id": "C", "text": "The Society of Mind" },
+    { "id": "D", "text": "Pattern Recognition" }
+  ],
+  "correct_answer": "A",
+  "explanation": "Книга показала ограничения однослойных перцептронов, что надолго затормозило исследования нейросетей.",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: это статья Тьюринга 1950 года. Правильный ответ — Perceptrons.",
+    "C": "Этот вариант не подходит: «The Society of Mind» — более поздняя работа Минского. Правильный ответ — Perceptrons.",
+    "D": "Этот вариант не подходит: «Pattern Recognition» — другая тема. Правильный ответ — Perceptrons."
+  },
+  "interesting_fact": "Интерес к нейросетям возродился в 1980-х с появлением обратного распространения ошибки.",
+  "source": { "title": "Hugging Face AI Dataset", "url": "https://huggingface.co/datasets/Ketan8010/AI" },
+  "tags": ["history", "perceptrons", "minsky"],
+  "id": "HISTORY-0139"
+},
+{
+  "category": "history",
+  "subcategory": "computing",
+  "difficulty": "advanced",
+  "type": "history",
+  "question": "Что такое архитектура фон Неймана?",
+  "options": [
+    { "id": "A", "text": "Компьютерная архитектура с хранимой программой в памяти" },
+    { "id": "B", "text": "Архитектура нейросетей с обратным распространением" },
+    { "id": "C", "text": "Протокол передачи данных" },
+    { "id": "D", "text": "Язык программирования для ИИ" }
+  ],
+  "correct_answer": "A",
+  "explanation": "Архитектура фон Неймана хранит и данные, и инструкции в одной памяти, что позволяет компьютеру быть универсальным.",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: это не про нейросети. Правильный ответ — Хранимая программа в памяти.",
+    "C": "Этот вариант не подходит: это не протокол. Правильный ответ — Хранимая программа в памяти.",
+    "D": "Этот вариант не подходит: это не язык. Правильный ответ — Хранимая программа в памяти."
+  },
+  "interesting_fact": "«Узкое место фон Неймана» — ограничение пропускной способности между CPU и памятью.",
+  "source": { "title": "CMU CS History", "url": "http://www.cs.cmu.edu/~15110-s26/practice/unit5/cs-history.html" },
+  "tags": ["history", "von-neumann-architecture"],
+  "id": "HISTORY-0140"
+},
+{
+  "category": "history",
+  "subcategory": "ai-winter",
+  "difficulty": "middle",
+  "type": "history",
+  "question": "В каком десятилетии произошёл первый «зимний» период ИИ?",
+  "options": [
+    { "id": "A", "text": "1970-е" },
+    { "id": "B", "text": "1950-е" },
+    { "id": "C", "text": "1990-е" },
+    { "id": "D", "text": "2010-е" }
+  ],
+  "correct_answer": "A",
+  "explanation": "Первый зимний период обычно датируется 1974–1980 годами, в середине 1970-х.",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: 1950-е — рождение ИИ. Правильный ответ — 1970-е.",
+    "C": "Этот вариант не подходит: 1990-е — возрождение интереса. Правильный ответ — 1970-е.",
+    "D": "Этот вариант не подходит: 2010-е — бум глубокого обучения. Правильный ответ — 1970-е."
+  },
+  "interesting_fact": "Отчёт Лайтхилла в Великобритании (1973) способствовал сокращению финансирования ИИ.",
+  "source": { "title": "VTU AI History", "url": "https://zenodo.org/records/21965673" },
+  "tags": ["history", "ai-winter"],
+  "id": "HISTORY-0141"
+},
+{
+  "category": "history",
+  "subcategory": "ai-milestones",
+  "difficulty": "middle",
+  "type": "history",
+  "question": "Какой голосовой ассистент Apple, запущенный в 2011 году, популяризировал ИИ в смартфонах?",
+  "options": [
+    { "id": "A", "text": "Siri" },
+    { "id": "B", "text": "Cortana" },
+    { "id": "C", "text": "Google Now" },
+    { "id": "D", "text": "Alexa" }
+  ],
+  "correct_answer": "A",
+  "explanation": "Siri дебютировала на iPhone 4S и стала одним из первых массовых голосовых ассистентов.",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: Cortana — ассистент Microsoft, позже. Правильный ответ — Siri.",
+    "C": "Этот вариант не подходит: Google Now появился в 2012. Правильный ответ — Siri.",
+    "D": "Этот вариант не подходит: Alexa вышла в 2014. Правильный ответ — Siri."
+  },
+  "interesting_fact": "Siri была куплена Apple в 2010 году и интегрирована в iOS.",
+  "source": { "title": "Daily Geek Show AI Quiz", "url": "https://dailygeekshow.com/test-technologie-ceux-qui-echouent-a-ce-quiz-pourraient-bien-etre-remplaces-par-lintelligence-artificielle/" },
+  "tags": ["history", "siri", "assistants"],
+  "id": "HISTORY-0142"
+},
+{
+  "category": "history",
+  "subcategory": "computing",
+  "difficulty": "middle",
+  "type": "history",
+  "question": "Кто изобрёл интегральную схему, позволившую создавать третье поколение компьютеров?",
+  "options": [
+    { "id": "A", "text": "Джек Килби" },
+    { "id": "B", "text": "Гордон Мур" },
+    { "id": "C", "text": "Роберт Нойс" },
+    { "id": "D", "text": "Джон фон Нейман" }
+  ],
+  "correct_answer": "A",
+  "explanation": "Джек Килби из Texas Instruments создал первую интегральную схему в 1958 году.",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: Мур сформулировал закон, а не изобрёл ИС. Правильный ответ — Джек Килби.",
+    "C": "Этот вариант не подходит: Нойс также работал над ИС, но Килби был первым. Правильный ответ — Джек Килби.",
+    "D": "Этот вариант не подходит: фон Нейман — архитектура компьютеров. Правильный ответ — Джек Килби."
+  },
+  "interesting_fact": "Роберт Нойс независимо создал похожую ИС в Fairchild Semiconductor.",
+  "source": { "title": "Google Question Bank", "url": "https://drive.usercontent.google.com/u/0/uc?id=1mZ_xjzHXqzbblbMHK4O43C7Dc9zzxi5R" },
+  "tags": ["history", "integrated-circuit", "kilby"],
+  "id": "HISTORY-0143"
+},
+{
+  "category": "history",
+  "subcategory": "ai-concepts",
+  "difficulty": "advanced",
+  "type": "history",
+  "question": "Что такое «китайская комната» Джона Сёрла?",
+  "options": [
+    { "id": "A", "text": "Мысленный эксперимент, ставящий под сомнение, что манипуляция символами даёт понимание" },
+    { "id": "B", "text": "Компьютер для игры в го" },
+    { "id": "C", "text": "Метод обучения нейросетей" },
+    { "id": "D", "text": "Первая экспертная система" }
+  ],
+  "correct_answer": "A",
+  "explanation": "Сёрл утверждал, что выполнение инструкций без понимания смысла не создаёт сознания.",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: это не компьютер. Правильный ответ — Мысленный эксперимент о понимании.",
+    "C": "Этот вариант не подходит: это не метод обучения. Правильный ответ — Мысленный эксперимент о понимании.",
+    "D": "Этот вариант не подходит: это не экспертная система. Правильный ответ — Мысленный эксперимент о понимании."
+  },
+  "interesting_fact": "Аргумент Сёрла — один из самых обсуждаемых в философии ИИ.",
+  "source": { "title": "Stanford Encyclopedia — Turing Test", "url": "https://plato.stanford.edu/entries/turing-test/" },
+  "tags": ["history", "searle", "philosophy"],
+  "id": "HISTORY-0144"
+},
+{
+  "category": "history",
+  "subcategory": "computing",
+  "difficulty": "middle",
+  "type": "history",
+  "question": "Что такое ENIAC и чем он знаменит?",
+  "options": [
+    { "id": "A", "text": "Первый электронный компьютер общего назначения" },
+    { "id": "B", "text": "Первый коммерческий микропроцессор" },
+    { "id": "C", "text": "Первый язык программирования" },
+    { "id": "D", "text": "Первая операционная система" }
+  ],
+  "correct_answer": "A",
+  "explanation": "ENIAC (Electronic Numerical Integrator and Computer) был завершён в 1945 году и использовал электронные лампы.",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: микропроцессоры появились в 1971. Правильный ответ — Первый электронный компьютер общего назначения.",
+    "C": "Этот вариант не подходит: языки программирования появились позже. Правильный ответ — Первый электронный компьютер общего назначения.",
+    "D": "Этот вариант не подходит: ОС появились позже. Правильный ответ — Первый электронный компьютер общего назначения."
+  },
+  "interesting_fact": "ENIAC программировался путём перепроводки, а не загрузкой программы из памяти.",
+  "source": { "title": "CMU CS History", "url": "http://www.cs.cmu.edu/~15110-s26/practice/unit5/cs-history.html" },
+  "tags": ["history", "eniac"],
+  "id": "HISTORY-0145"
+},
+{
+  "category": "history",
+  "subcategory": "ai-milestones",
+  "difficulty": "advanced",
+  "type": "history",
+  "question": "Что сделала система AlphaFold от DeepMind?",
+  "options": [
+    { "id": "A", "text": "Предсказала трёхмерные структуры белков с высокой точностью" },
+    { "id": "B", "text": "Победила в го" },
+    { "id": "C", "text": "Обыграла человека в шахматы" },
+    { "id": "D", "text": "Создала первого человекоподобного робота" }
+  ],
+  "correct_answer": "A",
+  "explanation": "AlphaFold2 произвёл революцию в структурной биологии, предсказав структуры более 200 млн белков.",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: в го победила AlphaGo. Правильный ответ — Предсказание структур белков.",
+    "C": "Этот вариант не подходит: в шахматы играл Deep Blue. Правильный ответ — Предсказание структур белков.",
+    "D": "Этот вариант не подходит: AlphaFold не создаёт роботов. Правильный ответ — Предсказание структур белков."
+  },
+  "interesting_fact": "База данных AlphaFold содержит предсказания для почти всех известных белков.",
+  "source": { "title": "AlphaFold Protein Structure Database", "url": "https://alphafold.ebi.ac.uk/" },
+  "tags": ["history", "alphafold", "science"],
+  "id": "HISTORY-0146"
+},
+{
+  "category": "history",
+  "subcategory": "ai-concepts",
+  "difficulty": "advanced",
+  "type": "history",
+  "question": "Что такое «Chinese Room» в контексте истории ИИ?",
+  "options": [
+    { "id": "A", "text": "Аргумент против сильного ИИ, утверждающий, что синтаксис не даёт семантики" },
+    { "id": "B", "text": "Компьютер, созданный в Китае" },
+    { "id": "C", "text": "Игра для обучения ИИ" },
+    { "id": "D", "text": "Дата-центр в Китае" }
+  ],
+  "correct_answer": "A",
+  "explanation": "Джон Сёрл утверждал, что машина, манипулирующая символами по правилам, не обязательно понимает их смысл.",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: это мысленный эксперимент. Правильный ответ — Аргумент против сильного ИИ.",
+    "C": "Этот вариант не подходит: это не игра. Правильный ответ — Аргумент против сильного ИИ.",
+    "D": "Этот вариант не подходит: это не дата-центр. Правильный ответ — Аргумент против сильного ИИ."
+  },
+  "interesting_fact": "Аргумент остаётся центральным в дебатах о сознании и ИИ.",
+  "source": { "title": "Stanford Encyclopedia — Turing Test", "url": "https://plato.stanford.edu/entries/turing-test/" },
+  "tags": ["history", "searle", "philosophy"],
+  "id": "HISTORY-0147"
+},
+{
+  "category": "history",
+  "subcategory": "computing",
+  "difficulty": "middle",
+  "type": "history",
+  "question": "Какая компания выпустила первый массовый персональный компьютер IBM PC в 1981 году?",
+  "options": [
+    { "id": "A", "text": "IBM" },
+    { "id": "B", "text": "Apple" },
+    { "id": "C", "text": "Microsoft" },
+    { "id": "D", "text": "Intel" }
+  ],
+  "correct_answer": "A",
+  "explanation": "IBM PC стал стандартом для бизнес- computing и способствовал распространению ПК.",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: Apple выпустила Apple II в 1977. Правильный ответ — IBM.",
+    "C": "Этот вариант не подходит: Microsoft создала ОС для IBM PC. Правильный ответ — IBM.",
+    "D": "Этот вариант не подходит: Intel производила процессоры. Правильный ответ — IBM."
+  },
+  "interesting_fact": "IBM PC использовал процессор Intel 8088 и операционную систему MS-DOS от Microsoft.",
+  "source": { "title": "StIAmmtisch Quiz", "url": "https://forge.apps.education.fr/dane_strasbourg/stiammtisch/-/blob/a376c63e3a2c07db3ecfbe8775e7cbefc0a9b01c/QR_1.md" },
+  "tags": ["history", "ibm-pc"],
+  "id": "HISTORY-0148"
+},
+{
+  "category": "history",
+  "subcategory": "ai-concepts",
+  "difficulty": "advanced",
+  "type": "history",
+  "question": "Кто сформулировал гипотезу «физической символьной системы»?",
+  "options": [
+    { "id": "A", "text": "Ньюэлл и Саймон" },
+    { "id": "B", "text": "Маккарти и Минский" },
+    { "id": "C", "text": "Тьюринг и Чёрч" },
+    { "id": "D", "text": "Розенблатт и Уидроу" }
+  ],
+  "correct_answer": "A",
+  "explanation": "Аллен Ньюэлл и Герберт Саймон утверждали, что физическая символьная система необходима и достаточна для общего интеллекта.",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: Маккарти и Минский — пионеры ИИ, но не авторы гипотезы. Правильный ответ — Ньюэлл и Саймон.",
+    "C": "Этот вариант не подходит: Тьюринг и Чёрч — теория вычислений. Правильный ответ — Ньюэлл и Саймон.",
+    "D": "Этот вариант не подходит: Розенблатт — перцептрон. Правильный ответ — Ньюэлл и Саймон."
+  },
+  "interesting_fact": "Гипотеза была основой символьного ИИ и оспаривалась субсимвольными подходами.",
+  "source": { "title": "Hugging Face AI Dataset", "url": "https://huggingface.co/datasets/Ketan8010/AI" },
+  "tags": ["history", "newell", "simon", "symbolic-ai"],
+  "id": "HISTORY-0149"
+},
+{
+  "category": "history",
+  "subcategory": "computing",
+  "difficulty": "middle",
+  "type": "history",
+  "question": "Какой язык программирования был создан Деннисом Ритчи в Bell Labs?",
+  "options": [
+    { "id": "A", "text": "C" },
+    { "id": "B", "text": "Python" },
+    { "id": "C", "text": "Java" },
+    { "id": "D", "text": "LISP" }
+  ],
+  "correct_answer": "A",
+  "explanation": "Деннис Ритчи создал язык C, который стал основой для многих современных языков и операционных систем.",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: Python создан Гвидо ван Россумом. Правильный ответ — C.",
+    "C": "Этот вариант не подходит: Java создана в Sun Microsystems. Правильный ответ — C.",
+    "D": "Этот вариант не подходит: LISP создан Маккарти. Правильный ответ — C."
+  },
+  "interesting_fact": "C также был использован для написания ядра Unix.",
+  "source": { "title": "CMU CS History", "url": "http://www.cs.cmu.edu/~15110-s26/practice/unit5/cs-history.html" },
+  "tags": ["history", "c-language", "ritchie"],
+  "id": "HISTORY-0150"
+},
+{
+  "category": "history",
+  "subcategory": "ai-milestones",
+  "difficulty": "advanced",
+  "type": "history",
+  "question": "Какое событие 2025 года некоторые назвали «моментом Спутника» для ИИ?",
+  "options": [
+    { "id": "A", "text": "DeepSeek стал топ-приложением в App Store" },
+    { "id": "B", "text": "Запуск AlphaGo" },
+    { "id": "C", "text": "Победа Deep Blue" },
+    { "id": "D", "text": "Создание ENIAC" }
+  ],
+  "correct_answer": "A",
+  "explanation": "Успех DeepSeek напомнил о запуске Спутника, когда СССР неожиданно опередил США в космосе.",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: AlphaGo — 2016. Правильный ответ — DeepSeek.",
+    "C": "Этот вариант не подходит: Deep Blue — 1997. Правильный ответ — DeepSeek.",
+    "D": "Этот вариант не подходит: ENIAC — 1945. Правильный ответ — DeepSeek."
+  },
+  "interesting_fact": "Термин «Sputnik moment» используется для обозначения неожиданного технологического прорыва конкурента.",
+  "source": { "title": "Britannica AI Quiz", "url": "https://www.britannica.com/procon-quiz/procons-artificial-intelligence-ai-quiz" },
+  "tags": ["history", "deepseek", "sputnik"],
+  "id": "HISTORY-0151"
+},
+{
+  "category": "history",
+  "subcategory": "ai-concepts",
+  "difficulty": "middle",
+  "type": "history",
+  "question": "Что означает термин «сильный ИИ» (Strong AI / AGI)?",
+  "options": [
+    { "id": "A", "text": "Гипотетический ИИ, способный решать любые задачи на уровне человека" },
+    { "id": "B", "text": "ИИ, работающий на мощных компьютерах" },
+    { "id": "C", "text": "ИИ, который всегда прав" },
+    { "id": "D", "text": "ИИ, используемый только в военных целях" }
+  ],
+  "correct_answer": "A",
+  "explanation": "AGI (Artificial General Intelligence) — гипотетический ИИ, способный к обобщению на любые задачи.",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: мощность железа не определяет сильный ИИ. Правильный ответ — Универсальный ИИ уровня человека.",
+    "C": "Этот вариант не подходит: сильный ИИ не гарантирует правильность. Правильный ответ — Универсальный ИИ уровня человека.",
+    "D": "Этот вариант не подходит: сильный ИИ не ограничен военными целями. Правильный ответ — Универсальный ИИ уровня человека."
+  },
+  "interesting_fact": "Современные LLM относятся к узкому ИИ, несмотря на широкий круг задач.",
+  "source": { "title": "Britannica AI Quiz", "url": "https://www.britannica.com/procon-quiz/procons-artificial-intelligence-ai-quiz" },
+  "tags": ["history", "agi"],
+  "id": "HISTORY-0152"
+},
+{
+  "category": "history",
+  "subcategory": "ai-birth",
+  "difficulty": "middle",
+  "type": "history",
+  "question": "Кто написал статью «Computing Machinery and Intelligence» (1950), где предложил тест Тьюринга?",
+  "options": [
+    { "id": "A", "text": "Алан Тьюринг" },
+    { "id": "B", "text": "Джон Маккарти" },
+    { "id": "C", "text": "Клод Шеннон" },
+    { "id": "D", "text": "Норберт Винер" }
+  ],
+  "correct_answer": "A",
+  "explanation": "Тьюринг опубликовал эту статью в журнале Mind, где описал «имитационную игру».",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: Маккарти ввёл термин «ИИ» в 1956. Правильный ответ — Алан Тьюринг.",
+    "C": "Этот вариант не подходит: Шеннон — теория информации. Правильный ответ — Алан Тьюринг.",
+    "D": "Этот вариант не подходит: Винер — кибернетика. Правильный ответ — Алан Тьюринг."
+  },
+  "interesting_fact": "Тьюринг также внёс решающий вклад во взлом шифра Enigma во время Второй мировой войны.",
+  "source": { "title": "Mind — Computing Machinery and Intelligence", "url": "https://academic.oup.com/mind/article/LIX/236/433/986238" },
+  "tags": ["history", "turing", "paper"],
+  "id": "HISTORY-0153"
+},
+{
+  "category": "history",
+  "subcategory": "computing",
+  "difficulty": "advanced",
+  "type": "history",
+  "question": "Что такое закон Мура и как он связан с историей вычислений?",
+  "options": [
+    { "id": "A", "text": "Число транзисторов на чипе удваивается примерно каждые два года, обеспечивая рост производительности" },
+    { "id": "B", "text": "Скорость интернета удваивается каждый год" },
+    { "id": "C", "text": "Объём жёстких дисков уменьшается вдвое каждый год" },
+    { "id": "D", "text": "Количество пользователей компьютеров удваивается каждое десятилетие" }
+  ],
+  "correct_answer": "A",
+  "explanation": "Закон Мура описывал экспоненциальный рост плотности транзисторов, что стимулировало развитие вычислительной техники.",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: закон Мура не про скорость интернета. Правильный ответ — Удвоение транзисторов.",
+    "C": "Этот вариант не подходит: объём дисков рос, а не уменьшался. Правильный ответ — Удвоение транзисторов.",
+    "D": "Этот вариант не подходит: закон Мура про транзисторы, не пользователей. Правильный ответ — Удвоение транзисторов."
+  },
+  "interesting_fact": "В последние годы темпы замедлились, и закон Мура перестал быть точным.",
+  "source": { "title": "MGU Question Bank", "url": "https://www.mgu.ac.in/uploads/syllabus/MCQ%20ENGLISH-LITEATURE%20&%20INFORMATICS.pdf" },
+  "tags": ["history", "moore-law"],
+  "id": "HISTORY-0154"
+},
+{
+  "category": "history",
+  "subcategory": "ai-concepts",
+  "difficulty": "middle",
+  "type": "history",
+  "question": "Что такое «эффект ELIZA»?",
+  "options": [
+    { "id": "A", "text": "Склонность людей приписывать компьютерам понимание, которого у них нет" },
+    { "id": "B", "text": "Ошибка в программе ELIZA" },
+    { "id": "C", "text": "Сбой при обработке текста" },
+    { "id": "D", "text": "Метод обучения чат-ботов" }
+  ],
+  "correct_answer": "A",
+  "explanation": "Пользователи ELIZA часто вели себя так, будто программа их понимает, хотя она просто следовала шаблонам.",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: это не ошибка программы. Правильный ответ — Приписывание понимания компьютерам.",
+    "C": "Этот вариант не подходит: это не технический сбой. Правильный ответ — Приписывание понимания компьютерам.",
+    "D": "Этот вариант не подходит: это не метод обучения. Правильный ответ — Приписывание понимания компьютерам."
+  },
+  "interesting_fact": "Эффект ELIZA актуален и для современных чат-ботов.",
+  "source": { "title": "MIT ELIZA", "url": "https://web.media.mit.edu/~minsky/papers/ComputersCantThink.html" },
+  "tags": ["history", "eliza", "anthropomorphism"],
+  "id": "HISTORY-0155"
+}

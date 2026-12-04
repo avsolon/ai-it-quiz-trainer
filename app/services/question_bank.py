@@ -1,4 +1,4 @@
-import json
+import json, random
 from sqlalchemy import select, func
 from sqlalchemy.orm import Session
 from app.core.config import DATA_FILE
@@ -37,17 +37,34 @@ def load_bank(db: Session) -> int:
     db.commit()
     return imported
 
+def _shuffle_options(options, correct_answer, wrong_explanations):
+    shuffled = list(options)
+    random.shuffle(shuffled)
+    old_to_new = {opt["id"]: chr(65 + i) for i, opt in enumerate(shuffled)}
+    new_correct = old_to_new[correct_answer]
+    new_wrong = {}
+    for old_key, val in wrong_explanations.items():
+        new_key = old_to_new.get(old_key, old_key)
+        new_wrong[new_key] = val
+    for opt in shuffled:
+        opt["id"] = old_to_new[opt["id"]]
+    return shuffled, new_correct, new_wrong
+
 def question_to_public(q: Question, reveal: bool = False) -> dict:
+    options = json.loads(q.options_json)
+    correct_answer = q.correct_answer
+    wrong_explanations = json.loads(q.wrong_explanations_json)
+    options, correct_answer, wrong_explanations = _shuffle_options(options, correct_answer, wrong_explanations)
     data = {
         "id": q.id, "category": q.category, "subcategory": q.subcategory,
         "difficulty": q.difficulty, "type": q.type, "question": q.question,
-        "options": json.loads(q.options_json), "tags": json.loads(q.tags_json),
+        "options": options, "tags": json.loads(q.tags_json),
     }
     if reveal:
         data.update({
-            "correct_answer": q.correct_answer,
+            "correct_answer": correct_answer,
             "explanation": q.explanation,
-            "wrong_answers_explanation": json.loads(q.wrong_explanations_json),
+            "wrong_answers_explanation": wrong_explanations,
             "interesting_fact": q.interesting_fact,
             "source": json.loads(q.source_json),
         })

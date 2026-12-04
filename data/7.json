@@ -1,0 +1,1199 @@
+{
+  "category": "it",
+  "subcategory": "python",
+  "difficulty": "junior",
+  "type": "technical",
+  "question": "Какой из перечисленных типов данных в Python является неизменяемым (immutable)?",
+  "options": [
+    { "id": "A", "text": "tuple" },
+    { "id": "B", "text": "list" },
+    { "id": "C", "text": "dict" },
+    { "id": "D", "text": "set" }
+  ],
+  "correct_answer": "A",
+  "explanation": "Tuple нельзя изменить после создания. List, dict и set являются изменяемыми.",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: list изменяем. Правильный ответ — tuple.",
+    "C": "Этот вариант не подходит: dict изменяем. Правильный ответ — tuple.",
+    "D": "Этот вариант не подходит: set изменяем. Правильный ответ — tuple."
+  },
+  "interesting_fact": "Объект внутри tuple при этом сам может быть изменяемым, но сама структура tuple остаётся неизменной.",
+  "source": { "title": "Python Data Model", "url": "https://docs.python.org/3/reference/datamodel.html" },
+  "tags": ["python", "types", "immutability"],
+  "id": "IT-0101"
+},
+{
+  "category": "it",
+  "subcategory": "python",
+  "difficulty": "junior",
+  "type": "trick",
+  "question": "Что вернёт bool([]) в Python?",
+  "options": [
+    { "id": "A", "text": "False" },
+    { "id": "B", "text": "True" },
+    { "id": "C", "text": "None" },
+    { "id": "D", "text": "SyntaxError" }
+  ],
+  "correct_answer": "A",
+  "explanation": "Пустые стандартные контейнеры (список, словарь, множество, строка) считаются ложными в булевом контексте.",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: пустой список не truthy. Правильный ответ — False.",
+    "C": "Этот вариант не подходит: bool() возвращает True или False. Правильный ответ — False.",
+    "D": "Этот вариант не подходит: выражение синтаксически корректно. Правильный ответ — False."
+  },
+  "interesting_fact": "Непустой список truthy даже если внутри лежит 0 или False.",
+  "source": { "title": "Python Truth Value Testing", "url": "https://docs.python.org/3/library/stdtypes.html#truth-value-testing" },
+  "tags": ["python", "bool", "trick"],
+  "id": "IT-0102"
+},
+{
+  "category": "it",
+  "subcategory": "python",
+  "difficulty": "middle",
+  "type": "technical",
+  "question": "Что проверяет оператор is в Python?",
+  "options": [
+    { "id": "A", "text": "Идентичность объектов (являются ли ссылки одним объектом)" },
+    { "id": "B", "text": "Равенство значений" },
+    { "id": "C", "text": "Принадлежность списку" },
+    { "id": "D", "text": "Целочисленное деление" }
+  ],
+  "correct_answer": "A",
+  "explanation": "is сравнивает идентичность объектов в памяти. Для сравнения значений используется ==.",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: для значений используется ==. Правильный ответ — Идентичность объектов.",
+    "C": "Этот вариант не подходит: принадлежность проверяется через in. Правильный ответ — Идентичность объектов.",
+    "D": "Этот вариант не подходит: деление — это //. Правильный ответ — Идентичность объектов."
+  },
+  "interesting_fact": "Для проверки None рекомендуется использовать is None, а не == None.",
+  "source": { "title": "Python Expressions — is", "url": "https://docs.python.org/3/reference/expressions.html#is" },
+  "tags": ["python", "operators", "interview"],
+  "id": "IT-0103"
+},
+{
+  "category": "it",
+  "subcategory": "python",
+  "difficulty": "middle",
+  "type": "technical",
+  "question": "Сколько раз выполнится тело цикла: `for i in range(5):`?",
+  "options": [
+    { "id": "A", "text": "5 раз (i = 0, 1, 2, 3, 4)" },
+    { "id": "B", "text": "4 раза" },
+    { "id": "C", "text": "6 раз" },
+    { "id": "D", "text": "Бесконечно" }
+  ],
+  "correct_answer": "A",
+  "explanation": "range(5) генерирует последовательность от 0 до 4 включительно, итого 5 итераций.",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: range(5) не включает 5, но включает 0. Правильный ответ — 5 раз.",
+    "C": "Этот вариант не подходит: range(5) не включает 5. Правильный ответ — 5 раз.",
+    "D": "Этот вариант не подходит: range(5) конечен. Правильный ответ — 5 раз."
+  },
+  "interesting_fact": "range(n) всегда генерирует n элементов: от 0 до n-1.",
+  "source": { "title": "CMU — While Loops", "url": "http://www.cs.cmu.edu/~15110-s25/practice/unit1/while_loops.html" },
+  "tags": ["python", "loops", "range"],
+  "id": "IT-0104"
+},
+{
+  "category": "it",
+  "subcategory": "python",
+  "difficulty": "middle",
+  "type": "technical",
+  "question": "Что произойдёт при выполнении кода: `x = [1, 2, 3]; y = x; y.append(4)`?",
+  "options": [
+    { "id": "A", "text": "x и y будут ссылаться на один и тот же список [1, 2, 3, 4]" },
+    { "id": "B", "text": "x останется [1, 2, 3], y станет [1, 2, 3, 4]" },
+    { "id": "C", "text": "Ошибка выполнения" },
+    { "id": "D", "text": "x станет [1, 2, 3, 4], y останется [1, 2, 3]" }
+  ],
+  "correct_answer": "A",
+  "explanation": "y = x не копирует список, а создаёт вторую ссылку на тот же объект. Изменение через y отражается на x.",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: список не копируется при присваивании. Правильный ответ — Оба ссылаются на один список.",
+    "C": "Этот вариант не подходит: код корректен. Правильный ответ — Оба ссылаются на один список.",
+    "D": "Этот вариант не подходит: x и y — одна ссылка, изменения видны в обоих. Правильный ответ — Оба ссылаются на один список."
+  },
+  "interesting_fact": "Для создания независимой копии списка используют x.copy() или list(x).",
+  "source": { "title": "Python Data Model", "url": "https://docs.python.org/3/reference/datamodel.html" },
+  "tags": ["python", "references", "mutation"],
+  "id": "IT-0105"
+},
+{
+  "category": "it",
+  "subcategory": "python",
+  "difficulty": "advanced",
+  "type": "technical",
+  "question": "Что описывает GIL в традиционной сборке CPython?",
+  "options": [
+    { "id": "A", "text": "Ограничивает одновременное исполнение Python bytecode потоками одного процесса" },
+    { "id": "B", "text": "Управляет SQL-транзакциями" },
+    { "id": "C", "text": "Шифрует HTTP-трафик" },
+    { "id": "D", "text": "Форматирует исходный код" }
+  ],
+  "correct_answer": "A",
+  "explanation": "GIL (Global Interpreter Lock) защищает внутреннее состояние интерпретатора и не позволяет нескольким потокам одновременно исполнять bytecode.",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: GIL не связан с БД. Правильный ответ — Ограничение исполнения bytecode потоками.",
+    "C": "Этот вариант не подходит: GIL не шифрование. Правильный ответ — Ограничение исполнения bytecode потоками.",
+    "D": "Этот вариант не подходит: форматирование кода не связано с GIL. Правильный ответ — Ограничение исполнения bytecode потоками."
+  },
+  "interesting_fact": "В Python 3.13 появились экспериментальные free-threaded сборки без GIL.",
+  "source": { "title": "Python FAQ — GIL", "url": "https://docs.python.org/3/faq/library.html#what-is-the-global-interpreter-lock" },
+  "tags": ["python", "gil", "concurrency"],
+  "id": "IT-0106"
+},
+{
+  "category": "it",
+  "subcategory": "python",
+  "difficulty": "middle",
+  "type": "technical",
+  "question": "Что делает срез `s[1:4]` для строки `s = 'abcdef'`?",
+  "options": [
+    { "id": "A", "text": "Возвращает 'bcd'" },
+    { "id": "B", "text": "Возвращает 'bcde'" },
+    { "id": "C", "text": "Возвращает 'abcd'" },
+    { "id": "D", "text": "Возвращает 'cde'" }
+  ],
+  "correct_answer": "A",
+  "explanation": "Срез включает начальный индекс (1) и не включает конечный (4), поэтому берутся символы с индексами 1, 2, 3.",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: индекс 4 не включается. Правильный ответ — 'bcd'.",
+    "C": "Этот вариант не подходит: срез начинается с 1, а не с 0. Правильный ответ — 'bcd'.",
+    "D": "Этот вариант не подходит: срез начинается с 1, а не с 2. Правильный ответ — 'bcd'."
+  },
+  "interesting_fact": "Срезы в Python работают по принципу [start:stop:step], где stop не включается.",
+  "source": { "title": "ИТМО — Задания по программированию", "url": "https://olymp.itmo.ru/files/2018-01/190b/4bfb/1f269b2f-b520-c53743d587e5.pdf" },
+  "tags": ["python", "slicing", "strings"],
+  "id": "IT-0107"
+},
+{
+  "category": "it",
+  "subcategory": "python",
+  "difficulty": "advanced",
+  "type": "technical",
+  "question": "Что такое декоратор в Python?",
+  "options": [
+    { "id": "A", "text": "Функция, которая принимает другую функцию и возвращает новую функцию, расширяя её поведение" },
+    { "id": "B", "text": "Способ объявления класса" },
+    { "id": "C", "text": "Тип данных для хранения коллекций" },
+    { "id": "D", "text": "Оператор для работы с файлами" }
+  ],
+  "correct_answer": "A",
+  "explanation": "Декоратор оборачивает функцию, добавляя логику до или после её вызова без изменения исходного кода.",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: декоратор не объявляет класс. Правильный ответ — Функция, расширяющая поведение другой функции.",
+    "C": "Этот вариант не подходит: декоратор не тип данных. Правильный ответ — Функция, расширяющая поведение другой функции.",
+    "D": "Этот вариант не подходит: декоратор не оператор файлов. Правильный ответ — Функция, расширяющая поведение другой функции."
+  },
+  "interesting_fact": "Декораторы часто используются для логирования, кэширования и проверки прав доступа.",
+  "source": { "title": "Python Decorators", "url": "https://docs.python.org/3/glossary.html#term-decorator" },
+  "tags": ["python", "decorators", "functions"],
+  "id": "IT-0108"
+},
+{
+  "category": "it",
+  "subcategory": "networks",
+  "difficulty": "junior",
+  "type": "factual",
+  "question": "Что такое IP-адрес?",
+  "options": [
+    { "id": "A", "text": "Уникальный числовой идентификатор устройства в сети" },
+    { "id": "B", "text": "Имя веб-сайта" },
+    { "id": "C", "text": "Протокол передачи файлов" },
+    { "id": "D", "text": "Тип сетевого кабеля" }
+  ],
+  "correct_answer": "A",
+  "explanation": "IP-адрес используется для идентификации устройства и маршрутизации пакетов в сети.",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: имя сайта — это домен. Правильный ответ — Числовой идентификатор устройства.",
+    "C": "Этот вариант не подходит: протокол передачи файлов — FTP. Правильный ответ — Числовой идентификатор устройства.",
+    "D": "Этот вариант не подходит: кабель — физическая среда. Правильный ответ — Числовой идентификатор устройства."
+  },
+  "interesting_fact": "IPv4 использует 32-битные адреса, IPv6 — 128-битные.",
+  "source": { "title": "АлтГУ — Сети и системы передачи", "url": "https://www.asu.ru/sveden/education/programs/subject/410587/" },
+  "tags": ["networks", "ip", "basics"],
+  "id": "IT-0109"
+},
+{
+  "category": "it",
+  "subcategory": "networks",
+  "difficulty": "middle",
+  "type": "technical",
+  "question": "Какой протокол обеспечивает надёжную передачу данных с установлением соединения?",
+  "options": [
+    { "id": "A", "text": "TCP" },
+    { "id": "B", "text": "UDP" },
+    { "id": "C", "text": "IP" },
+    { "id": "D", "text": "ICMP" }
+  ],
+  "correct_answer": "A",
+  "explanation": "TCP гарантирует доставку, порядок пакетов и повторную отправку при потерях.",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: UDP не гарантирует доставку. Правильный ответ — TCP.",
+    "C": "Этот вариант не подходит: IP отвечает за адресацию и маршрутизацию, а не надёжность. Правильный ответ — TCP.",
+    "D": "Этот вариант не подходит: ICMP используется для диагностики. Правильный ответ — TCP."
+  },
+  "interesting_fact": "UDP быстрее, но менее надёжен; используется в стриминге и играх.",
+  "source": { "title": "АлтГУ — Сети и системы передачи", "url": "https://www.asu.ru/sveden/education/programs/subject/410587/" },
+  "tags": ["networks", "tcp", "udp"],
+  "id": "IT-0110"
+},
+{
+  "category": "it",
+  "subcategory": "networks",
+  "difficulty": "middle",
+  "type": "technical",
+  "question": "Какой протокол преобразует доменные имена в IP-адреса?",
+  "options": [
+    { "id": "A", "text": "DNS" },
+    { "id": "B", "text": "DHCP" },
+    { "id": "C", "text": "ARP" },
+    { "id": "D", "text": "FTP" }
+  ],
+  "correct_answer": "A",
+  "explanation": "DNS (Domain Name System) сопоставляет удобные имена вроде example.com с IP-адресами.",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: DHCP назначает IP-адреса. Правильный ответ — DNS.",
+    "C": "Этот вариант не подходит: ARP сопоставляет IP с MAC. Правильный ответ — DNS.",
+    "D": "Этот вариант не подходит: FTP передаёт файлы. Правильный ответ — DNS."
+  },
+  "interesting_fact": "DNS-серверы образуют иерархическую распределённую систему.",
+  "source": { "title": "АлтГУ — Сети и системы передачи", "url": "https://www.asu.ru/sveden/education/programs/subject/410587/" },
+  "tags": ["networks", "dns", "protocols"],
+  "id": "IT-0111"
+},
+{
+  "category": "it",
+  "subcategory": "networks",
+  "difficulty": "junior",
+  "type": "factual",
+  "question": "Какая топология локальной сети соединяет все устройства последовательно в одну линию?",
+  "options": [
+    { "id": "A", "text": "Шинная (bus)" },
+    { "id": "B", "text": "Звезда (star)" },
+    { "id": "C", "text": "Кольцо (ring)" },
+    { "id": "D", "text": "Дерево (tree)" }
+  ],
+  "correct_answer": "A",
+  "explanation": "В шинной топологии все устройства подключены к общему кабелю (шине).",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: звезда — подключение к центральному устройству. Правильный ответ — Шинная.",
+    "C": "Этот вариант не подходит: кольцо — замкнутая цепочка. Правильный ответ — Шинная.",
+    "D": "Этот вариант не подходит: дерево — иерархическая структура. Правильный ответ — Шинная."
+  },
+  "interesting_fact": "Шинная топология устарела из-за сложности диагностики обрывов.",
+  "source": { "title": "МИИТ — Сетевые технологии", "url": "http://miit.ru/content/%D0%A0%D0%9F%D0%94.pdf?id_wm=1052628" },
+  "tags": ["networks", "topology", "bus"],
+  "id": "IT-0112"
+},
+{
+  "category": "it",
+  "subcategory": "networks",
+  "difficulty": "middle",
+  "type": "technical",
+  "question": "Какое устройство соединяет разные сети и пересылает пакеты между ними?",
+  "options": [
+    { "id": "A", "text": "Маршрутизатор (router)" },
+    { "id": "B", "text": "Коммутатор (switch)" },
+    { "id": "C", "text": "Концентратор (hub)" },
+    { "id": "D", "text": "Повторитель (repeater)" }
+  ],
+  "correct_answer": "A",
+  "explanation": "Маршрутизатор определяет путь пакетов между различными сетями на основе IP-адресов.",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: коммутатор соединяет устройства в одной сети. Правильный ответ — Маршрутизатор.",
+    "C": "Этот вариант не подходит: концентратор повторяет сигнал. Правильный ответ — Маршрутизатор.",
+    "D": "Этот вариант не подходит: повторитель усиливает сигнал. Правильный ответ — Маршрутизатор."
+  },
+  "interesting_fact": "Маршрутизаторы работают на сетевом уровне модели OSI (уровень 3).",
+  "source": { "title": "Jeremy's IT Lab — CCNA", "url": "https://archive.org/download/JeremysITLab/JeremysITLab/Free%20CCNA%20%C2%A6%20Network%20Devices%20%C2%A6%20Day%201%20%C2%A6%20CCNA%20200-301%20Complete%20Course/Free%20CCNA%20%C2%A6%20Network%20Devices%20%C2%A6%20Day%201%20%C2%A6%20CCNA%20200-301%20Complete%20Course%20(1080p_30fps_H264-128kbit_AAC).English.srt" },
+  "tags": ["networks", "router", "devices"],
+  "id": "IT-0113"
+},
+{
+  "category": "it",
+  "subcategory": "networks",
+  "difficulty": "advanced",
+  "type": "technical",
+  "question": "На каком уровне модели OSI работает протокол HTTP?",
+  "options": [
+    { "id": "A", "text": "Прикладной (Application)" },
+    { "id": "B", "text": "Транспортный (Transport)" },
+    { "id": "C", "text": "Сетевой (Network)" },
+    { "id": "D", "text": "Канальный (Data Link)" }
+  ],
+  "correct_answer": "A",
+  "explanation": "HTTP — протокол прикладного уровня, взаимодействующий напрямую с приложениями (браузерами, серверами).",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: транспортный уровень — TCP/UDP. Правильный ответ — Прикладной.",
+    "C": "Этот вариант не подходит: сетевой уровень — IP. Правильный ответ — Прикладной.",
+    "D": "Этот вариант не подходит: канальный уровень — Ethernet. Правильный ответ — Прикладной."
+  },
+  "interesting_fact": "Модель OSI имеет 7 уровней, но на практике чаще используют модель TCP/IP с 4 уровнями.",
+  "source": { "title": "АлтГУ — Сети и системы передачи", "url": "https://www.asu.ru/sveden/education/programs/subject/410587/" },
+  "tags": ["networks", "osi", "http"],
+  "id": "IT-0114"
+},
+{
+  "category": "it",
+  "subcategory": "networks",
+  "difficulty": "middle",
+  "type": "factual",
+  "question": "Что такое DHCP?",
+  "options": [
+    { "id": "A", "text": "Протокол автоматического назначения IP-адресов устройствам в сети" },
+    { "id": "B", "text": "Протокол передачи файлов" },
+    { "id": "C", "text": "Протокол шифрования почты" },
+    { "id": "D", "text": "Протокол синхронизации времени" }
+  ],
+  "correct_answer": "A",
+  "explanation": "DHCP автоматически выдаёт устройствам IP-адрес, маску подсети, шлюз и DNS-серверы.",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: передача файлов — FTP. Правильный ответ — Автоматическое назначение IP.",
+    "C": "Этот вариант не подходит: шифрование почты — PGP/S/MIME. Правильный ответ — Автоматическое назначение IP.",
+    "D": "Этот вариант не подходит: синхронизация времени — NTP. Правильный ответ — Автоматическое назначение IP."
+  },
+  "interesting_fact": "Без DHCP каждому устройству пришлось бы вручную назначать IP-адрес.",
+  "source": { "title": "АлтГУ — Сети и системы передачи", "url": "https://www.asu.ru/sveden/education/programs/subject/410587/" },
+  "tags": ["networks", "dhcp", "protocols"],
+  "id": "IT-0115"
+},
+{
+  "category": "it",
+  "subcategory": "networks",
+  "difficulty": "advanced",
+  "type": "technical",
+  "question": "Что такое маска подсети?",
+  "options": [
+    { "id": "A", "text": "Определяет, какая часть IP-адреса относится к сети, а какая — к хосту" },
+    { "id": "B", "text": "Пароль для доступа к роутеру" },
+    { "id": "C", "text": "Скорость сетевого соединения" },
+    { "id": "D", "text": "Тип сетевого кабеля" }
+  ],
+  "correct_answer": "A",
+  "explanation": "Маска подсети разделяет IP-адрес на сетевую часть и часть хоста для маршрутизации.",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: маска не пароль. Правильный ответ — Разделение сети и хоста.",
+    "C": "Этот вариант не подходит: скорость — пропускная способность. Правильный ответ — Разделение сети и хоста.",
+    "D": "Этот вариант не подходит: кабель — физическая среда. Правильный ответ — Разделение сети и хоста."
+  },
+  "interesting_fact": "Маска 255.255.255.0 означает, что первые 24 бита — сеть, последние 8 — хост.",
+  "source": { "title": "АлтГУ — Сети и системы передачи", "url": "https://www.asu.ru/sveden/education/programs/subject/410587/" },
+  "tags": ["networks", "subnet-mask", "ip"],
+  "id": "IT-0116"
+},
+{
+  "category": "it",
+  "subcategory": "networks",
+  "difficulty": "middle",
+  "type": "trick",
+  "question": "Чем коммутатор (switch) отличается от концентратора (hub)?",
+  "options": [
+    { "id": "A", "text": "Коммутатор передаёт кадры только целевому устройству, концентратор — всем устройствам" },
+    { "id": "B", "text": "Коммутатор работает только по Wi-Fi" },
+    { "id": "C", "text": "Концентратор быстрее коммутатора" },
+    { "id": "D", "text": "Они идентичны" }
+  ],
+  "correct_answer": "A",
+  "explanation": "Коммутатор изучает MAC-адреса и направляет кадры адресату. Концентратор повторяет сигнал на все порты.",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: коммутатор — проводное устройство. Правильный ответ — Коммутатор направляет целевому устройству.",
+    "C": "Этот вариант не подходит: концентратор менее эффективен. Правильный ответ — Коммутатор направляет целевому устройству.",
+    "D": "Этот вариант не подходит: это разные устройства. Правильный ответ — Коммутатор направляет целевому устройству."
+  },
+  "interesting_fact": "Концентраторы устарели и почти не используются в современных сетях.",
+  "source": { "title": "Jeremy's IT Lab — CCNA", "url": "https://archive.org/download/JeremysITLab/JeremysITLab/Free%20CCNA%20%C2%A6%20Network%20Devices%20%C2%A6%20Day%201%20%C2%A6%20CCNA%20200-301%20Complete%20Course/Free%20CCNA%20%C2%A6%20Network%20Devices%20%C2%A6%20Day%201%20%C2%A6%20CCNA%20200-301%20Complete%20Course%20(1080p_30fps_H264-128kbit_AAC).English.srt" },
+  "tags": ["networks", "switch", "hub", "trick"],
+  "id": "IT-0117"
+},
+{
+  "category": "it",
+  "subcategory": "networks",
+  "difficulty": "advanced",
+  "type": "technical",
+  "question": "Какой протокол используется для преобразования IP-адреса в MAC-адрес в локальной сети?",
+  "options": [
+    { "id": "A", "text": "ARP" },
+    { "id": "B", "text": "DNS" },
+    { "id": "C", "text": "DHCP" },
+    { "id": "D", "text": "ICMP" }
+  ],
+  "correct_answer": "A",
+  "explanation": "ARP (Address Resolution Protocol) находит MAC-адрес устройства по известному IP-адресу.",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: DNS преобразует имена в IP. Правильный ответ — ARP.",
+    "C": "Этот вариант не подходит: DHCP назначает IP. Правильный ответ — ARP.",
+    "D": "Этот вариант не подходит: ICMP — диагностика. Правильный ответ — ARP."
+  },
+  "interesting_fact": "ARP работает в пределах локальной сети; для маршрутизации между сетями используется IP.",
+  "source": { "title": "АлтГУ — Сети и системы передачи", "url": "https://www.asu.ru/sveden/education/programs/subject/410587/" },
+  "tags": ["networks", "arp", "protocols"],
+  "id": "IT-0118"
+},
+{
+  "category": "it",
+  "subcategory": "networks",
+  "difficulty": "junior",
+  "type": "factual",
+  "question": "Что означает аббревиатура LAN?",
+  "options": [
+    { "id": "A", "text": "Local Area Network — локальная сеть" },
+    { "id": "B", "text": "Large Access Network — большая сеть доступа" },
+    { "id": "C", "text": "Long Area Network — протяжённая сеть" },
+    { "id": "D", "text": "Linked Area Node — связанный узел" }
+  ],
+  "correct_answer": "A",
+  "explanation": "LAN — сеть, объединяющая устройства в пределах одного помещения, здания или кампуса.",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: это не стандартная расшифровка. Правильный ответ — Local Area Network.",
+    "C": "Этот вариант не подходит: LAN не про протяжённость. Правильный ответ — Local Area Network.",
+    "D": "Этот вариант не подходит: это не стандартная расшифровка. Правильный ответ — Local Area Network."
+  },
+  "interesting_fact": "WAN (Wide Area Network) — глобальная сеть, соединяющая LAN по всему миру.",
+  "source": { "title": "МИИТ — Сетевые технологии", "url": "http://miit.ru/content/%D0%A0%D0%9F%D0%94.pdf?id_wm=1052628" },
+  "tags": ["networks", "lan", "basics"],
+  "id": "IT-0119"
+},
+{
+  "category": "it",
+  "subcategory": "networks",
+  "difficulty": "middle",
+  "type": "technical",
+  "question": "Что такое порт в контексте сетей?",
+  "options": [
+    { "id": "A", "text": "Числовой идентификатор приложения или службы на устройстве" },
+    { "id": "B", "text": "Физический разъём для кабеля" },
+    { "id": "C", "text": "IP-адрес устройства" },
+    { "id": "D", "text": "MAC-адрес сетевой карты" }
+  ],
+  "correct_answer": "A",
+  "explanation": "Порты позволяют различать сетевые службы на одном устройстве (например, HTTP — 80, HTTPS — 443).",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: физический разъём — не сетевой порт. Правильный ответ — Идентификатор службы.",
+    "C": "Этот вариант не подходит: IP-адрес идентифицирует устройство, а не службу. Правильный ответ — Идентификатор службы.",
+    "D": "Этот вариант не подходит: MAC-адрес — аппаратный адрес. Правильный ответ — Идентификатор службы."
+  },
+  "interesting_fact": "Порты бывают TCP и UDP; всего доступно 65536 портов.",
+  "source": { "title": "АлтГУ — Сети и системы передачи", "url": "https://www.asu.ru/sveden/education/programs/subject/410587/" },
+  "tags": ["networks", "ports", "protocols"],
+  "id": "IT-0120"
+},
+{
+  "category": "it",
+  "subcategory": "networks",
+  "difficulty": "advanced",
+  "type": "scenario",
+  "question": "Пользователь не может открыть сайт по доменному имени, но сайт открывается по IP-адресу. Что вероятнее всего не работает?",
+  "options": [
+    { "id": "A", "text": "DNS-сервер" },
+    { "id": "B", "text": "Веб-сервер" },
+    { "id": "C", "text": "Маршрутизатор" },
+    { "id": "D", "text": "Сетевой кабель" }
+  ],
+  "correct_answer": "A",
+  "explanation": "Если сайт доступен по IP, но не по имени, проблема в разрешении имён — DNS.",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: веб-сервер работает, раз сайт открывается по IP. Правильный ответ — DNS.",
+    "C": "Этот вариант не подходит: маршрутизация работает, иначе IP тоже был бы недоступен. Правильный ответ — DNS.",
+    "D": "Этот вариант не подходит: кабель работает, раз есть соединение. Правильный ответ — DNS."
+  },
+  "interesting_fact": "Команда nslookup или dig помогает проверить разрешение имён.",
+  "source": { "title": "АлтГУ — Сети и системы передачи", "url": "https://www.asu.ru/sveden/education/programs/subject/410587/" },
+  "tags": ["networks", "dns", "troubleshooting"],
+  "id": "IT-0121"
+},
+{
+  "category": "it",
+  "subcategory": "databases",
+  "difficulty": "junior",
+  "type": "factual",
+  "question": "Что такое база данных?",
+  "options": [
+    { "id": "A", "text": "Организованная совокупность взаимосвязанных данных, хранящаяся на внешнем носителе" },
+    { "id": "B", "text": "Любой текстовый файл" },
+    { "id": "C", "text": "Программа для редактирования фото" },
+    { "id": "D", "text": "Тип сетевого протокола" }
+  ],
+  "correct_answer": "A",
+  "explanation": "База данных — это структурированное хранилище данных, управляемое СУБД.",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: не любой файл является БД. Правильный ответ — Организованная совокупность данных.",
+    "C": "Этот вариант не подходит: фоторедактор — не БД. Правильный ответ — Организованная совокупность данных.",
+    "D": "Этот вариант не подходит: протокол — не БД. Правильный ответ — Организованная совокупность данных."
+  },
+  "interesting_fact": "СУБД (система управления базами данных) обеспечивает доступ к данным и их целостность.",
+  "source": { "title": "ВГТУ — Базы данных", "url": "https://cchgeu.ru/upload/iblock/155/4z9n6kjs1xhrmfbna6e5wrkcx06ye65k/RP_BDLINBAS_2023.pdf" },
+  "tags": ["databases", "basics"],
+  "id": "IT-0122"
+},
+{
+  "category": "it",
+  "subcategory": "databases",
+  "difficulty": "junior",
+  "type": "factual",
+  "question": "Что такое первичный ключ (primary key) в таблице базы данных?",
+  "options": [
+    { "id": "A", "text": "Поле или набор полей, уникально идентифицирующих каждую запись" },
+    { "id": "B", "text": "Поле, которое может содержать повторяющиеся значения" },
+    { "id": "C", "text": "Поле для хранения паролей" },
+    { "id": "D", "text": "Внешний ключ другой таблицы" }
+  ],
+  "correct_answer": "A",
+  "explanation": "Первичный ключ гарантирует уникальность каждой строки и не может быть NULL.",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: первичный ключ уникален. Правильный ответ — Уникальный идентификатор записи.",
+    "C": "Этот вариант не подходит: пароли не связаны с первичным ключом. Правильный ответ — Уникальный идентификатор записи.",
+    "D": "Этот вариант не подходит: внешний ключ ссылается на первичный ключ другой таблицы. Правильный ответ — Уникальный идентификатор записи."
+  },
+  "interesting_fact": "В одной таблице может быть только один первичный ключ, но он может состоять из нескольких полей.",
+  "source": { "title": "Coursera — Using Databases with Python", "url": "https://raw.githubusercontent.com/MrinmoiHossain/Online-Courses-Learning/2a4ce7590d1f6d1dfa5cfde632660b562fcff596/Coursera/Using%20Databases%20with%20Python/Week-3/Quiz/Multi-Table-Relational-SQL.ipynb" },
+  "tags": ["databases", "primary-key", "sql"],
+  "id": "IT-0123"
+},
+{
+  "category": "it",
+  "subcategory": "databases",
+  "difficulty": "middle",
+  "type": "technical",
+  "question": "Что такое внешний ключ (foreign key)?",
+  "options": [
+    { "id": "A", "text": "Поле, которое ссылается на первичный ключ другой таблицы" },
+    { "id": "B", "text": "Поле, уникальное в каждой записи" },
+    { "id": "C", "text": "Поле для хранения больших текстов" },
+    { "id": "D", "text": "Индекс для ускорения поиска" }
+  ],
+  "correct_answer": "A",
+  "explanation": "Внешний ключ обеспечивает ссылочную целостность между таблицами.",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: уникальность — свойство первичного ключа. Правильный ответ — Ссылка на первичный ключ другой таблицы.",
+    "C": "Этот вариант не подходит: большие тексты — тип данных, не ключ. Правильный ответ — Ссылка на первичный ключ другой таблицы.",
+    "D": "Этот вариант не подходит: индекс — структура ускорения. Правильный ответ — Ссылка на первичный ключ другой таблицы."
+  },
+  "interesting_fact": "Внешний ключ может быть NULL, если связь необязательна.",
+  "source": { "title": "АлтГУ — Основы проектирования БД", "url": "https://www.asu.ru/sveden/education/programs/subject/576644/" },
+  "tags": ["databases", "foreign-key", "sql"],
+  "id": "IT-0124"
+},
+{
+  "category": "it",
+  "subcategory": "databases",
+  "difficulty": "middle",
+  "type": "technical",
+  "question": "Что делает оператор SQL `SELECT`?",
+  "options": [
+    { "id": "A", "text": "Извлекает данные из таблицы" },
+    { "id": "B", "text": "Добавляет новые записи" },
+    { "id": "C", "text": "Удаляет таблицу" },
+    { "id": "D", "text": "Изменяет структуру таблицы" }
+  ],
+  "correct_answer": "A",
+  "explanation": "SELECT — основной оператор для чтения данных из базы.",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: добавление — INSERT. Правильный ответ — Извлечение данных.",
+    "C": "Этот вариант не подходит: удаление таблицы — DROP TABLE. Правильный ответ — Извлечение данных.",
+    "D": "Этот вариант не подходит: изменение структуры — ALTER TABLE. Правильный ответ — Извлечение данных."
+  },
+  "interesting_fact": "SELECT можно дополнять WHERE, ORDER BY, GROUP BY и JOIN.",
+  "source": { "title": "АлтГУ — Основы проектирования БД", "url": "https://www.asu.ru/sveden/education/programs/subject/576644/" },
+  "tags": ["databases", "sql", "select"],
+  "id": "IT-0125"
+},
+{
+  "category": "it",
+  "subcategory": "databases",
+  "difficulty": "middle",
+  "type": "technical",
+  "question": "Для чего используется оператор JOIN в SQL?",
+  "options": [
+    { "id": "A", "text": "Для объединения строк из двух или более таблиц на основе связанного столбца" },
+    { "id": "B", "text": "Для создания новой таблицы" },
+    { "id": "C", "text": "Для удаления дубликатов" },
+    { "id": "D", "text": "Для сортировки результатов" }
+  ],
+  "correct_answer": "A",
+  "explanation": "JOIN связывает таблицы по общим полям (обычно внешний ключ = первичный ключ).",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: создание таблицы — CREATE TABLE. Правильный ответ — Объединение строк из таблиц.",
+    "C": "Этот вариант не подходит: удаление дубликатов — DISTINCT. Правильный ответ — Объединение строк из таблиц.",
+    "D": "Этот вариант не подходит: сортировка — ORDER BY. Правильный ответ — Объединение строк из таблиц."
+  },
+  "interesting_fact": "INNER JOIN возвращает только совпадающие строки; LEFT JOIN — все строки левой таблицы.",
+  "source": { "title": "Coursera — Using Databases with Python", "url": "https://raw.githubusercontent.com/MrinmoiHossain/Online-Courses-Learning/2a4ce7590d1f6d1dfa5cfde632660b562fcff596/Coursera/Using%20Databases%20with%20Python/Week-3/Quiz/Multi-Table-Relational-SQL.ipynb" },
+  "tags": ["databases", "sql", "join"],
+  "id": "IT-0126"
+},
+{
+  "category": "it",
+  "subcategory": "databases",
+  "difficulty": "advanced",
+  "type": "trick",
+  "question": "Что произойдёт при выполнении `JOIN` двух таблиц без условия `ON`?",
+  "options": [
+    { "id": "A", "text": "Получится декартово произведение: число строк равно произведению строк первой и второй таблиц" },
+    { "id": "B", "text": "Ошибка синтаксиса" },
+    { "id": "C", "text": "Вернутся только совпадающие строки" },
+    { "id": "D", "text": "Вернётся пустой результат" }
+  ],
+  "correct_answer": "A",
+  "explanation": "Без условия соединения каждая строка первой таблицы соединяется с каждой строкой второй.",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: синтаксис допустим, но результат нежелателен. Правильный ответ — Декартово произведение.",
+    "C": "Этот вариант не подходит: без ON совпадение не проверяется. Правильный ответ — Декартово произведение.",
+    "D": "Этот вариант не подходит: результат не пустой, а очень большой. Правильный ответ — Декартово произведение."
+  },
+  "interesting_fact": "Декартово произведение часто возникает по ошибке и может привести к огромным результатам.",
+  "source": { "title": "Coursera — Using Databases with Python", "url": "https://raw.githubusercontent.com/MrinmoiHossain/Online-Courses-Learning/2a4ce7590d1f6d1dfa5cfde632660b562fcff596/Coursera/Using%20Databases%20with%20Python/Week-3/Quiz/Multi-Table-Relational-SQL.ipynb" },
+  "tags": ["databases", "sql", "join", "trick"],
+  "id": "IT-0127"
+},
+{
+  "category": "it",
+  "subcategory": "databases",
+  "difficulty": "middle",
+  "type": "technical",
+  "question": "Что такое нормализация базы данных?",
+  "options": [
+    { "id": "A", "text": "Процесс организации данных для уменьшения избыточности и улучшения целостности" },
+    { "id": "B", "text": "Сжатие файлов базы данных" },
+    { "id": "C", "text": "Шифрование данных" },
+    { "id": "D", "text": "Резервное копирование" }
+  ],
+  "correct_answer": "A",
+  "explanation": "Нормализация разбивает данные на связанные таблицы, устраняя дублирование и аномалии.",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: сжатие — не нормализация. Правильный ответ — Организация данных для уменьшения избыточности.",
+    "C": "Этот вариант не подходит: шифрование — защита данных. Правильный ответ — Организация данных для уменьшения избыточности.",
+    "D": "Этот вариант не подходит: резервное копирование — отдельный процесс. Правильный ответ — Организация данных для уменьшения избыточности."
+  },
+  "interesting_fact": "Первая нормальная форма (1NF) требует атомарности значений в каждом столбце.",
+  "source": { "title": "АлтГУ — Основы проектирования БД", "url": "https://www.asu.ru/sveden/education/programs/subject/576644/" },
+  "tags": ["databases", "normalization", "design"],
+  "id": "IT-0128"
+},
+{
+  "category": "it",
+  "subcategory": "databases",
+  "difficulty": "advanced",
+  "type": "technical",
+  "question": "Какое требование первой нормальной формы (1NF)?",
+  "options": [
+    { "id": "A", "text": "Все значения в столбцах должны быть атомарными (не содержать множественных значений)" },
+    { "id": "B", "text": "Таблица должна иметь первичный ключ" },
+    { "id": "C", "text": "Все внешние ключи должны быть удалены" },
+    { "id": "D", "text": "Таблица должна содержать только числовые данные" }
+  ],
+  "correct_answer": "A",
+  "explanation": "1NF запрещает хранение списков или множественных значений в одной ячейке.",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: первичный ключ не обязателен для 1NF. Правильный ответ — Атомарность значений.",
+    "C": "Этот вариант не подходит: внешние ключи не связаны с 1NF. Правильный ответ — Атомарность значений.",
+    "D": "Этот вариант не подходит: 1NF не ограничивает типы данных. Правильный ответ — Атомарность значений."
+  },
+  "interesting_fact": "Хранение телефонов клиента в одной ячейке через запятую нарушает 1NF.",
+  "source": { "title": "GitHub — SQL MCQ", "url": "https://github.com/emmi135/sql-basics/blob/master/sql-mcq.md" },
+  "tags": ["databases", "normalization", "1nf"],
+  "id": "IT-0129"
+},
+{
+  "category": "it",
+  "subcategory": "databases",
+  "difficulty": "middle",
+  "type": "technical",
+  "question": "Что такое индекс в базе данных?",
+  "options": [
+    { "id": "A", "text": "Структура данных для ускорения поиска и извлечения строк" },
+    { "id": "B", "text": "Список всех таблиц базы" },
+    { "id": "C", "text": "Тип внешнего ключа" },
+    { "id": "D", "text": "Файл резервной копии" }
+  ],
+  "correct_answer": "A",
+  "explanation": "Индекс работает как оглавление книги: позволяет быстрее находить нужные строки.",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: список таблиц — метаданные. Правильный ответ — Структура для ускорения поиска.",
+    "C": "Этот вариант не подходит: индекс не тип ключа. Правильный ответ — Структура для ускорения поиска.",
+    "D": "Этот вариант не подходит: резервная копия — отдельный файл. Правильный ответ — Структура для ускорения поиска."
+  },
+  "interesting_fact": "Индексы ускоряют чтение, но замедляют вставку и обновление.",
+  "source": { "title": "АлтГУ — Основы проектирования БД", "url": "https://www.asu.ru/sveden/education/programs/subject/576644/" },
+  "tags": ["databases", "index", "performance"],
+  "id": "IT-0130"
+},
+{
+  "category": "it",
+  "subcategory": "databases",
+  "difficulty": "advanced",
+  "type": "scenario",
+  "question": "Связь «многие-ко-многим» между студентами и курсами. Как правильно реализовать её в реляционной БД?",
+  "options": [
+    { "id": "A", "text": "Создать промежуточную таблицу с внешними ключами к обеим таблицам" },
+    { "id": "B", "text": "Добавить внешний ключ в таблицу студентов" },
+    { "id": "C", "text": "Добавить внешний ключ в таблицу курсов" },
+    { "id": "D", "text": "Хранить список курсов в одной ячейке студента" }
+  ],
+  "correct_answer": "A",
+  "explanation": "Промежуточная (связующая) таблица разрешает связь M:N, храня пары ключей.",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: один студент может быть на многих курсах. Правильный ответ — Промежуточная таблица.",
+    "C": "Этот вариант не подходит: один курс может иметь многих студентов. Правильный ответ — Промежуточная таблица.",
+    "D": "Этот вариант не подходит: список в ячейке нарушает 1NF. Правильный ответ — Промежуточная таблица."
+  },
+  "interesting_fact": "Промежуточная таблица может содержать дополнительные поля, например дату записи или оценку.",
+  "source": { "title": "GitHub — SQL MCQ", "url": "https://github.com/emmi135/sql-basics/blob/master/sql-mcq.md" },
+  "tags": ["databases", "relationships", "many-to-many"],
+  "id": "IT-0131"
+},
+{
+  "category": "it",
+  "subcategory": "databases",
+  "difficulty": "middle",
+  "type": "technical",
+  "question": "Какой SQL-оператор используется для добавления новой записи в таблицу?",
+  "options": [
+    { "id": "A", "text": "INSERT" },
+    { "id": "B", "text": "UPDATE" },
+    { "id": "C", "text": "SELECT" },
+    { "id": "D", "text": "DELETE" }
+  ],
+  "correct_answer": "A",
+  "explanation": "INSERT добавляет новые строки в таблицу.",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: UPDATE изменяет существующие записи. Правильный ответ — INSERT.",
+    "C": "Этот вариант не подходит: SELECT читает данные. Правильный ответ — INSERT.",
+    "D": "Этот вариант не подходит: DELETE удаляет записи. Правильный ответ — INSERT."
+  },
+  "interesting_fact": "INSERT может добавлять одну строку или несколько за один запрос.",
+  "source": { "title": "АлтГУ — Основы проектирования БД", "url": "https://www.asu.ru/sveden/education/programs/subject/576644/" },
+  "tags": ["databases", "sql", "insert"],
+  "id": "IT-0132"
+},
+{
+  "category": "it",
+  "subcategory": "databases",
+  "difficulty": "advanced",
+  "type": "technical",
+  "question": "Что такое транзакция в базе данных?",
+  "options": [
+    { "id": "A", "text": "Набор операций, который выполняется как единое целое: либо все операции успешны, либо ни одна" },
+    { "id": "B", "text": "Один SQL-запрос SELECT" },
+    { "id": "C", "text": "Резервная копия базы данных" },
+    { "id": "D", "text": "Индекс для ускорения поиска" }
+  ],
+  "correct_answer": "A",
+  "explanation": "Транзакции обеспечивают атомарность: при ошибке изменения откатываются (ROLLBACK).",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: SELECT сам по себе не транзакция. Правильный ответ — Набор операций как единое целое.",
+    "C": "Этот вариант не подходит: резервная копия — не транзакция. Правильный ответ — Набор операций как единое целое.",
+    "D": "Этот вариант не подходит: индекс — структура ускорения. Правильный ответ — Набор операций как единое целое."
+  },
+  "interesting_fact": "Свойства транзакций описываются акронимом ACID: Atomicity, Consistency, Isolation, Durability.",
+  "source": { "title": "GitHub — SQL MCQ", "url": "https://github.com/emmi135/sql-basics/blob/master/sql-mcq.md" },
+  "tags": ["databases", "transactions", "acid"],
+  "id": "IT-0133"
+},
+{
+  "category": "it",
+  "subcategory": "databases",
+  "difficulty": "middle",
+  "type": "technical",
+  "question": "Какой оператор SQL используется для изменения существующих записей в таблице?",
+  "options": [
+    { "id": "A", "text": "UPDATE" },
+    { "id": "B", "text": "INSERT" },
+    { "id": "C", "text": "SELECT" },
+    { "id": "D", "text": "CREATE" }
+  ],
+  "correct_answer": "A",
+  "explanation": "UPDATE изменяет значения в существующих строках, обычно с условием WHERE.",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: INSERT добавляет новые строки. Правильный ответ — UPDATE.",
+    "C": "Этот вариант не подходит: SELECT только читает. Правильный ответ — UPDATE.",
+    "D": "Этот вариант не подходит: CREATE создаёт объекты. Правильный ответ — UPDATE."
+  },
+  "interesting_fact": "UPDATE без WHERE изменит все строки таблицы — это частая ошибка.",
+  "source": { "title": "АлтГУ — Основы проектирования БД", "url": "https://www.asu.ru/sveden/education/programs/subject/576644/" },
+  "tags": ["databases", "sql", "update"],
+  "id": "IT-0134"
+},
+{
+  "category": "it",
+  "subcategory": "databases",
+  "difficulty": "advanced",
+  "type": "scenario",
+  "question": "Почему не рекомендуется использовать email в качестве первичного ключа?",
+  "options": [
+    { "id": "A", "text": "Email может измениться, что усложнит обновление связей во всех таблицах" },
+    { "id": "B", "text": "Email слишком длинный для хранения" },
+    { "id": "C", "text": "Email не может быть уникальным" },
+    { "id": "D", "text": "Email не поддерживается в реляционных БД" }
+  ],
+  "correct_answer": "A",
+  "explanation": "Первичный ключ должен быть стабильным. Если email меняется, придётся обновлять все внешние ключи.",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: длина email обычно приемлема. Правильный ответ — Email может измениться.",
+    "C": "Этот вариант не подходит: email может быть уникальным. Правильный ответ — Email может измениться.",
+    "D": "Этот вариант не подходит: email поддерживается как строка. Правильный ответ — Email может измениться."
+  },
+  "interesting_fact": "Лучше использовать суррогатный ключ (например, автоинкрементный ID), а email хранить как обычное поле с UNIQUE.",
+  "source": { "title": "Coursera — Using Databases with Python", "url": "https://raw.githubusercontent.com/MrinmoiHossain/Online-Courses-Learning/2a4ce7590d1f6d1dfa5cfde632660b562fcff596/Coursera/Using%20Databases%20with%20Python/Week-3/Quiz/Multi-Table-Relational-SQL.ipynb" },
+  "tags": ["databases", "primary-key", "design"],
+  "id": "IT-0135"
+},
+{
+  "category": "it",
+  "subcategory": "python",
+  "difficulty": "middle",
+  "type": "technical",
+  "question": "Что делает функция `len()` в Python?",
+  "options": [
+    { "id": "A", "text": "Возвращает количество элементов в объекте (строке, списке, словаре и т.д.)" },
+    { "id": "B", "text": "Удаляет последний элемент" },
+    { "id": "C", "text": "Сортирует коллекцию" },
+    { "id": "D", "text": "Преобразует строку в число" }
+  ],
+  "correct_answer": "A",
+  "explanation": "len() возвращает длину строки, списка, кортежа, словаря или множества.",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: удаление — pop() или del. Правильный ответ — Количество элементов.",
+    "C": "Этот вариант не подходит: сортировка — sorted() или .sort(). Правильный ответ — Количество элементов.",
+    "D": "Этот вариант не подходит: преобразование — int() или float(). Правильный ответ — Количество элементов."
+  },
+  "interesting_fact": "len() работает за O(1) для встроенных типов, так как длина хранится в объекте.",
+  "source": { "title": "Python Built-in Functions", "url": "https://docs.python.org/3/library/functions.html#len" },
+  "tags": ["python", "len", "builtins"],
+  "id": "IT-0136"
+},
+{
+  "category": "it",
+  "subcategory": "python",
+  "difficulty": "middle",
+  "type": "technical",
+  "question": "Что выведет код: `print(2 ** 3 ** 2)` в Python?",
+  "options": [
+    { "id": "A", "text": "512" },
+    { "id": "B", "text": "64" },
+    { "id": "C", "text": "12" },
+    { "id": "D", "text": "Ошибка" }
+  ],
+  "correct_answer": "A",
+  "explanation": "Оператор ** правоассоциативен: 3 ** 2 = 9, затем 2 ** 9 = 512.",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: это результат (2**3)**2. Правильный ответ — 512.",
+    "C": "Этот вариант не подходит: 12 — это 2*3*2. Правильный ответ — 512.",
+    "D": "Этот вариант не подходит: выражение корректно. Правильный ответ — 512."
+  },
+  "interesting_fact": "Скобки могут изменить порядок: (2 ** 3) ** 2 = 64.",
+  "source": { "title": "Python Operator Precedence", "url": "https://docs.python.org/3/reference/expressions.html#operator-precedence" },
+  "tags": ["python", "operators", "precedence"],
+  "id": "IT-0137"
+},
+{
+  "category": "it",
+  "subcategory": "networks",
+  "difficulty": "middle",
+  "type": "technical",
+  "question": "Что такое MAC-адрес?",
+  "options": [
+    { "id": "A", "text": "Уникальный аппаратный адрес сетевого интерфейса, назначаемый производителем" },
+    { "id": "B", "text": "Логический адрес, назначаемый DHCP" },
+    { "id": "C", "text": "Доменное имя устройства" },
+    { "id": "D", "text": "Номер порта приложения" }
+  ],
+  "correct_answer": "A",
+  "explanation": "MAC-адрес используется на канальном уровне для идентификации устройства в локальной сети.",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: логический адрес — IP. Правильный ответ — Аппаратный адрес интерфейса.",
+    "C": "Этот вариант не подходит: доменное имя — для людей. Правильный ответ — Аппаратный адрес интерфейса.",
+    "D": "Этот вариант не подходит: порт — идентификатор службы. Правильный ответ — Аппаратный адрес интерфейса."
+  },
+  "interesting_fact": "MAC-адрес обычно записывается как 6 пар шестнадцатеричных цифр, например 00:1A:2B:3C:4D:5E.",
+  "source": { "title": "АлтГУ — Сети и системы передачи", "url": "https://www.asu.ru/sveden/education/programs/subject/410587/" },
+  "tags": ["networks", "mac", "basics"],
+  "id": "IT-0138"
+},
+{
+  "category": "it",
+  "subcategory": "networks",
+  "difficulty": "advanced",
+  "type": "scenario",
+  "question": "Почему UDP предпочитают TCP для видеозвонков и онлайн-игр?",
+  "options": [
+    { "id": "A", "text": "UDP имеет меньшую задержку, так как не ждёт подтверждения доставки и не повторяет потерянные пакеты" },
+    { "id": "B", "text": "UDP гарантирует доставку всех пакетов" },
+    { "id": "C", "text": "UDP шифрует данные" },
+    { "id": "D", "text": "UDP использует меньше портов" }
+  ],
+  "correct_answer": "A",
+  "explanation": "В реальном времени важнее низкая задержка, чем гарантированная доставка каждого пакета.",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: UDP не гарантирует доставку. Правильный ответ — Меньшая задержка.",
+    "C": "Этот вариант не подходит: UDP не шифрует. Правильный ответ — Меньшая задержка.",
+    "D": "Этот вариант не подходит: количество портов не связано с выбором протокола. Правильный ответ — Меньшая задержка."
+  },
+  "interesting_fact": "При потере пакета в видеозвонке лучше пропустить кадр, чем ждать повторной отправки.",
+  "source": { "title": "АлтГУ — Сети и системы передачи", "url": "https://www.asu.ru/sveden/education/programs/subject/410587/" },
+  "tags": ["networks", "udp", "tcp", "realtime"],
+  "id": "IT-0139"
+},
+{
+  "category": "it",
+  "subcategory": "databases",
+  "difficulty": "middle",
+  "type": "technical",
+  "question": "Что делает оператор `WHERE` в SQL-запросе?",
+  "options": [
+    { "id": "A", "text": "Фильтрует строки по заданному условию" },
+    { "id": "B", "text": "Сортирует результаты" },
+    { "id": "C", "text": "Группирует данные" },
+    { "id": "D", "text": "Объединяет таблицы" }
+  ],
+  "correct_answer": "A",
+  "explanation": "WHERE определяет, какие строки будут включены в результат запроса.",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: сортировка — ORDER BY. Правильный ответ — Фильтрация строк.",
+    "C": "Этот вариант не подходит: группировка — GROUP BY. Правильный ответ — Фильтрация строк.",
+    "D": "Этот вариант не подходит: объединение — JOIN. Правильный ответ — Фильтрация строк."
+  },
+  "interesting_fact": "WHERE применяется до группировки; для фильтрации групп используется HAVING.",
+  "source": { "title": "АлтГУ — Основы проектирования БД", "url": "https://www.asu.ru/sveden/education/programs/subject/576644/" },
+  "tags": ["databases", "sql", "where"],
+  "id": "IT-0140"
+},
+{
+  "category": "it",
+  "subcategory": "databases",
+  "difficulty": "advanced",
+  "type": "technical",
+  "question": "Что такое денормализация и когда она используется?",
+  "options": [
+    { "id": "A", "text": "Намеренное добавление избыточности для ускорения чтения; используется в аналитических системах" },
+    { "id": "B", "text": "Удаление всех индексов" },
+    { "id": "C", "text": "Полное удаление данных" },
+    { "id": "D", "text": "Шифрование таблиц" }
+  ],
+  "correct_answer": "A",
+  "explanation": "Денормализация снижает количество JOIN, ускоряя запросы ценой дублирования данных.",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: удаление индексов — не денормализация. Правильный ответ — Добавление избыточности для скорости.",
+    "C": "Этот вариант не подходит: удаление данных — не денормализация. Правильный ответ — Добавление избыточности для скорости.",
+    "D": "Этот вариант не подходит: шифрование не связано с денормализацией. Правильный ответ — Добавление избыточности для скорости."
+  },
+  "interesting_fact": "Денормализация часто используется в хранилищах данных (data warehouses) и OLAP-системах.",
+  "source": { "title": "GitHub — SQL MCQ", "url": "https://github.com/emmi135/sql-basics/blob/master/sql-mcq.md" },
+  "tags": ["databases", "denormalization", "performance"],
+  "id": "IT-0141"
+},
+{
+  "category": "it",
+  "subcategory": "networks",
+  "difficulty": "middle",
+  "type": "technical",
+  "question": "Что такое шлюз по умолчанию (default gateway)?",
+  "options": [
+    { "id": "A", "text": "IP-адрес устройства, через которое трафик направляется в другие сети" },
+    { "id": "B", "text": "Адрес DNS-сервера" },
+    { "id": "C", "text": "MAC-адрес коммутатора" },
+    { "id": "D", "text": "Порт для подключения кабеля" }
+  ],
+  "correct_answer": "A",
+  "explanation": "Шлюз по умолчанию — обычно маршрутизатор, который пересылает пакеты за пределы локальной сети.",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: DNS — отдельный сервер. Правильный ответ — Устройство для выхода в другие сети.",
+    "C": "Этот вариант не подходит: MAC-адрес — аппаратный адрес. Правильный ответ — Устройство для выхода в другие сети.",
+    "D": "Этот вариант не подходит: порт — идентификатор службы. Правильный ответ — Устройство для выхода в другие сети."
+  },
+  "interesting_fact": "Без шлюза по умолчанию устройство может общаться только в пределах своей подсети.",
+  "source": { "title": "АлтГУ — Сети и системы передачи", "url": "https://www.asu.ru/sveden/education/programs/subject/410587/" },
+  "tags": ["networks", "gateway", "routing"],
+  "id": "IT-0142"
+},
+{
+  "category": "it",
+  "subcategory": "python",
+  "difficulty": "middle",
+  "type": "technical",
+  "question": "Что такое list comprehension в Python?",
+  "options": [
+    { "id": "A", "text": "Компактный способ создания списка на основе существующей последовательности" },
+    { "id": "B", "text": "Метод сортировки списка" },
+    { "id": "C", "text": "Функция для удаления элементов" },
+    { "id": "D", "text": "Тип данных для хранения пар ключ-значение" }
+  ],
+  "correct_answer": "A",
+  "explanation": "List comprehension позволяет создавать списки в одну строку: `[x*2 for x in range(5)]`.",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: сортировка — sorted() или .sort(). Правильный ответ — Компактное создание списка.",
+    "C": "Этот вариант не подходит: удаление — remove() или del. Правильный ответ — Компактное создание списка.",
+    "D": "Этот вариант не подходит: пары ключ-значение — dict. Правильный ответ — Компактное создание списка."
+  },
+  "interesting_fact": "List comprehension может включать условие: `[x for x in range(10) if x % 2 == 0]`.",
+  "source": { "title": "Python List Comprehensions", "url": "https://docs.python.org/3/tutorial/datastructures.html#list-comprehensions" },
+  "tags": ["python", "list-comprehension", "syntax"],
+  "id": "IT-0143"
+},
+{
+  "category": "it",
+  "subcategory": "databases",
+  "difficulty": "advanced",
+  "type": "technical",
+  "question": "Что такое ограничение UNIQUE в SQL?",
+  "options": [
+    { "id": "A", "text": "Гарантирует, что все значения в столбце (или комбинации столбцов) различны" },
+    { "id": "B", "text": "Запрещает NULL-значения" },
+    { "id": "C", "text": "Автоматически создаёт первичный ключ" },
+    { "id": "D", "text": "Удаляет дубликаты строк" }
+  ],
+  "correct_answer": "A",
+  "explanation": "UNIQUE обеспечивает уникальность значений, но в отличие от PRIMARY KEY может допускать NULL (зависит от СУБД).",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: для запрета NULL используется NOT NULL. Правильный ответ — Уникальность значений.",
+    "C": "Этот вариант не подходит: UNIQUE не создаёт первичный ключ автоматически. Правильный ответ — Уникальность значений.",
+    "D": "Этот вариант не подходит: UNIQUE предотвращает дубликаты, но не удаляет существующие. Правильный ответ — Уникальность значений."
+  },
+  "interesting_fact": "Таблица может иметь несколько ограничений UNIQUE, но только один PRIMARY KEY.",
+  "source": { "title": "АлтГУ — Основы проектирования БД", "url": "https://www.asu.ru/sveden/education/programs/subject/576644/" },
+  "tags": ["databases", "constraints", "unique"],
+  "id": "IT-0144"
+},
+{
+  "category": "it",
+  "subcategory": "networks",
+  "difficulty": "junior",
+  "type": "factual",
+  "question": "Что означает аббревиатура WWW?",
+  "options": [
+    { "id": "A", "text": "World Wide Web" },
+    { "id": "B", "text": "Wide World Web" },
+    { "id": "C", "text": "Web World Wide" },
+    { "id": "D", "text": "World Web Wide" }
+  ],
+  "correct_answer": "A",
+  "explanation": "WWW — Всемирная паутина, система гипертекстовых документов, доступных через интернет.",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: порядок слов неверный. Правильный ответ — World Wide Web.",
+    "C": "Этот вариант не подходит: порядок слов неверный. Правильный ответ — World Wide Web.",
+    "D": "Этот вариант не подходит: порядок слов неверный. Правильный ответ — World Wide Web."
+  },
+  "interesting_fact": "WWW была изобретена Тимом Бернерс-Ли в CERN в 1989 году.",
+  "source": { "title": "CERN — Birth of the Web", "url": "https://home.cern/science/computing/birth-web" },
+  "tags": ["networks", "www", "basics"],
+  "id": "IT-0145"
+},
+{
+  "category": "it",
+  "subcategory": "python",
+  "difficulty": "advanced",
+  "type": "technical",
+  "question": "Что такое генератор (generator) в Python?",
+  "options": [
+    { "id": "A", "text": "Функция, которая возвращает значения по одному через yield, не храня всю последовательность в памяти" },
+    { "id": "B", "text": "Функция для генерации случайных чисел" },
+    { "id": "C", "text": "Тип списка" },
+    { "id": "D", "text": "Метод сортировки" }
+  ],
+  "correct_answer": "A",
+  "explanation": "Генераторы ленивы: они вычисляют следующее значение только при запросе, экономя память.",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: для случайных чисел используется random. Правильный ответ — Функция с yield.",
+    "C": "Этот вариант не подходит: генератор не список. Правильный ответ — Функция с yield.",
+    "D": "Этот вариант не подходит: сортировка — отдельная операция. Правильный ответ — Функция с yield."
+  },
+  "interesting_fact": "Генераторы полезны для обработки больших файлов, которые не помещаются в память.",
+  "source": { "title": "Python Generators", "url": "https://docs.python.org/3/tutorial/classes.html#generators" },
+  "tags": ["python", "generators", "yield"],
+  "id": "IT-0146"
+},
+{
+  "category": "it",
+  "subcategory": "databases",
+  "difficulty": "middle",
+  "type": "technical",
+  "question": "Что делает оператор `GROUP BY` в SQL?",
+  "options": [
+    { "id": "A", "text": "Группирует строки с одинаковыми значениями в указанных столбцах для агрегатных функций" },
+    { "id": "B", "text": "Сортирует результаты" },
+    { "id": "D", "text": "Фильтрует строки" }
+  ],
+  "correct_answer": "A",
+  "explanation": "GROUP BY используется с COUNT, SUM, AVG и другими агрегатными функциями.",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: сортировка — ORDER BY. Правильный ответ — Группировка строк.",
+    "C": "Этот вариант не подходит: объединение таблиц — JOIN. Правильный ответ — Группировка строк.",
+    "D": "Этот вариант не подходит: фильтрация — WHERE. Правильный ответ — Группировка строк."
+  },
+  "interesting_fact": "HAVING используется для фильтрации групп после GROUP BY.",
+  "source": { "title": "Coursera — Using Databases with Python", "url": "https://raw.githubusercontent.com/MrinmoiHossain/Online-Courses-Learning/2a4ce7590d1f6d1dfa5cfde632660b562fcff596/Coursera/Using%20Databases%20with%20Python/Week-3/Quiz/Multi-Table-Relational-SQL.ipynb" },
+  "tags": ["databases", "sql", "group-by"],
+  "id": "IT-0147"
+},
+{
+  "category": "it",
+  "subcategory": "python",
+  "difficulty": "middle",
+  "type": "trick",
+  "question": "Что выведет код: `print(0.1 + 0.2 == 0.3)` в Python?",
+  "options": [
+    { "id": "A", "text": "False" },
+    { "id": "B", "text": "True" },
+    { "id": "C", "text": "Ошибка" },
+    { "id": "D", "text": "None" }
+  ],
+  "correct_answer": "A",
+  "explanation": "Из-за ошибок представления чисел с плавающей точкой 0.1 + 0.2 не равно ровно 0.3.",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: сравнение даёт False. Правильный ответ — False.",
+    "C": "Этот вариант не подходит: код корректен. Правильный ответ — False.",
+    "D": "Этот вариант не подходит: print выведет False, а не None. Правильный ответ — False."
+  },
+  "interesting_fact": "Для сравнения浮 чисел используют math.isclose() или округление.",
+  "source": { "title": "IIT Bombay — CS101 Practice", "url": "https://www.cse.iitb.ac.in/~cs101/2024.1/lectures/10_Practice_Session_D3.pdf" },
+  "tags": ["python", "floating-point", "trick"],
+  "id": "IT-0148"
+},
+{
+  "category": "it",
+  "subcategory": "networks",
+  "difficulty": "middle",
+  "type": "technical",
+  "question": "Что такое модель OSI?",
+  "options": [
+    { "id": "A", "text": "Семиуровневая эталонная модель взаимодействия открытых систем" },
+    { "id": "B", "text": "Операционная система для серверов" },
+    { "id": "C", "text": "Протокол передачи файлов" },
+    { "id": "D", "text": "Тип сетевого кабеля" }
+  ],
+  "correct_answer": "A",
+  "explanation": "OSI описывает, как данные передаются от приложения через сеть к приложению на другом устройстве.",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: OSI — не операционная система. Правильный ответ — Семиуровневая модель.",
+    "C": "Этот вариант не подходит: OSI — не протокол. Правильный ответ — Семиуровневая модель.",
+    "D": "Этот вариант не подходит: кабель — физическая среда. Правильный ответ — Семиуровневая модель."
+  },
+  "interesting_fact": "Уровни OSI: физический, канальный, сетевой, транспортный, сеансовый, представления, прикладной.",
+  "source": { "title": "АлтГУ — Сети и системы передачи", "url": "https://www.asu.ru/sveden/education/programs/subject/410587/" },
+  "tags": ["networks", "osi", "model"],
+  "id": "IT-0149"
+},
+{
+  "category": "it",
+  "subcategory": "databases",
+  "difficulty": "junior",
+  "type": "factual",
+  "question": "Что такое SQL?",
+  "options": [
+    { "id": "A", "text": "Язык структурированных запросов для работы с реляционными базами данных" },
+    { "id": "B", "text": "Язык программирования для создания сайтов" },
+    { "id": "C", "text": "Протокол передачи данных" },
+    { "id": "D", "text": "Тип операционной системы" }
+  ],
+  "correct_answer": "A",
+  "explanation": "SQL используется для создания, чтения, обновления и удаления данных в реляционных БД.",
+  "wrong_answers_explanation": {
+    "B": "Этот вариант не подходит: для сайтов используются HTML/CSS/JS. Правильный ответ — Язык запросов к БД.",
+    "C": "Этот вариант не подходит: SQL — не протокол. Правильный ответ — Язык запросов к БД.",
+    "D": "Этот вариант не подходит: SQL — не ОС. Правильный ответ — Язык запросов к БД."
+  },
+  "interesting_fact": "SQL был разработан в IBM в 1970-х и стал стандартом для реляционных БД.",
+  "source": { "title": "АлтГУ — Основы проектирования БД", "url": "https://www.asu.ru/sveden/education/programs/subject/576644/" },
+  "tags": ["databases", "sql", "basics"],
+  "id": "IT-0150"
+}

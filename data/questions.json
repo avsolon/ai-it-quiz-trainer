@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "language": "ru",
   "description": "Первая партия оригинальных вопросов для обучающего IT/AI-квиз-тренажёра.",
-  "total_questions": 100,
+  "total_questions": 480,
   "categories": [
     {
       "id": "llm",
@@ -7247,7 +7247,7 @@
       "interesting_fact": "Классификация спама — типичный пример supervised learning.",
       "source": {
         "title": "CMU — Machine Learning",
-        "url": "http://www.cs.cmu.edu/~15110-s26/practice/unit4/machine_learning.html"
+        "url": "https://www.cs.cmu.edu/~15110-s26/practice/unit4/machine_learning.html"
       },
       "tags": [
         "supervised-learning",
@@ -7289,7 +7289,7 @@
       "interesting_fact": "Кластеризация клиентов по поведению — пример unsupervised learning.",
       "source": {
         "title": "CMU — Machine Learning",
-        "url": "http://www.cs.cmu.edu/~15110-s26/practice/unit4/machine_learning.html"
+        "url": "https://www.cs.cmu.edu/~15110-s26/practice/unit4/machine_learning.html"
       },
       "tags": [
         "unsupervised-learning",
@@ -8764,7 +8764,7 @@
       "interesting_fact": "Фильтры спама — классический пример классификации.",
       "source": {
         "title": "CMU — Machine Learning",
-        "url": "http://www.cs.cmu.edu/~15110-s26/practice/unit4/machine_learning.html"
+        "url": "https://www.cs.cmu.edu/~15110-s26/practice/unit4/machine_learning.html"
       },
       "tags": [
         "classification",
@@ -8806,7 +8806,7 @@
       "interesting_fact": "Прогноз температуры на завтра — пример регрессии.",
       "source": {
         "title": "CMU — Machine Learning",
-        "url": "http://www.cs.cmu.edu/~15110-s26/practice/unit4/machine_learning.html"
+        "url": "https://www.cs.cmu.edu/~15110-s26/practice/unit4/machine_learning.html"
       },
       "tags": [
         "regression",
@@ -12729,7 +12729,7 @@
       "interesting_fact": "Аналитическая машина так и не была построена при жизни Бэббиджа из-за технических ограничений эпохи.",
       "source": {
         "title": "CMU CS History",
-        "url": "http://www.cs.cmu.edu/~15110-s26/practice/unit5/cs-history.html"
+        "url": "https://www.cs.cmu.edu/~15110-s26/practice/unit5/cs-history.html"
       },
       "tags": [
         "history",
@@ -12771,7 +12771,7 @@
       "interesting_fact": "Ада Лавлейс считается первым программистом в истории.",
       "source": {
         "title": "CMU CS History",
-        "url": "http://www.cs.cmu.edu/~15110-s26/practice/unit5/cs-history.html"
+        "url": "https://www.cs.cmu.edu/~15110-s26/practice/unit5/cs-history.html"
       },
       "tags": [
         "history",
@@ -13025,7 +13025,7 @@
       "interesting_fact": "Книга Минского и Пейперта «Perceptrons» (1969) надолго снизила интерес к нейросетям.",
       "source": {
         "title": "SUNY Oswego — Roots of AI",
-        "url": "http://cs.oswego.edu/~kgray3/CSC416WorkSite/Lisp/MMChapter1.pdf"
+        "url": "https://cs.oswego.edu/~kgray3/CSC416WorkSite/Lisp/MMChapter1.pdf"
       },
       "tags": [
         "history",
@@ -13410,7 +13410,7 @@
       "interesting_fact": "ENIAC весил около 27 тонн и занимал целую комнату.",
       "source": {
         "title": "CMU CS History",
-        "url": "http://www.cs.cmu.edu/~15110-s26/practice/unit5/cs-history.html"
+        "url": "https://www.cs.cmu.edu/~15110-s26/practice/unit5/cs-history.html"
       },
       "tags": [
         "history",
@@ -13579,7 +13579,7 @@
       "interesting_fact": "Первое сообщение по ARPANET было отправлено в 1969 году и представляло собой «LO» (система упала на «LOGIN»).",
       "source": {
         "title": "CMU CS History",
-        "url": "http://www.cs.cmu.edu/~15110-s26/practice/unit5/cs-history.html"
+        "url": "https://www.cs.cmu.edu/~15110-s26/practice/unit5/cs-history.html"
       },
       "tags": [
         "history",
@@ -13665,7 +13665,7 @@
       "interesting_fact": "TCP/IP был принят как стандарт ARPANET 1 января 1983 года.",
       "source": {
         "title": "CMU CS History",
-        "url": "http://www.cs.cmu.edu/~15110-s26/practice/unit5/cs-history.html"
+        "url": "https://www.cs.cmu.edu/~15110-s26/practice/unit5/cs-history.html"
       },
       "tags": [
         "history",
@@ -14050,7 +14050,7 @@
       "interesting_fact": "Демонстрация длилась около 90 минут и произвела огромное впечатление на индустрию.",
       "source": {
         "title": "CMU CS History",
-        "url": "http://www.cs.cmu.edu/~15110-s26/practice/unit5/cs-history.html"
+        "url": "https://www.cs.cmu.edu/~15110-s26/practice/unit5/cs-history.html"
       },
       "tags": [
         "history",
@@ -14093,7 +14093,7 @@
       "interesting_fact": "Минский также был соавтором книги «Perceptrons», которая затормозила развитие нейросетей.",
       "source": {
         "title": "SUNY Oswego — Roots of AI",
-        "url": "http://cs.oswego.edu/~kgray3/CSC416WorkSite/Lisp/MMChapter1.pdf"
+        "url": "https://cs.oswego.edu/~kgray3/CSC416WorkSite/Lisp/MMChapter1.pdf"
       },
       "tags": [
         "history",
@@ -14392,7 +14392,7 @@
       "interesting_fact": "«Узкое место фон Неймана» — ограничение пропускной способности между CPU и памятью.",
       "source": {
         "title": "CMU CS History",
-        "url": "http://www.cs.cmu.edu/~15110-s26/practice/unit5/cs-history.html"
+        "url": "https://www.cs.cmu.edu/~15110-s26/practice/unit5/cs-history.html"
       },
       "tags": [
         "history",
@@ -14605,7 +14605,7 @@
       "interesting_fact": "ENIAC программировался путём перепроводки, а не загрузкой программы из памяти.",
       "source": {
         "title": "CMU CS History",
-        "url": "http://www.cs.cmu.edu/~15110-s26/practice/unit5/cs-history.html"
+        "url": "https://www.cs.cmu.edu/~15110-s26/practice/unit5/cs-history.html"
       },
       "tags": [
         "history",
@@ -14819,7 +14819,7 @@
       "interesting_fact": "C также был использован для написания ядра Unix.",
       "source": {
         "title": "CMU CS History",
-        "url": "http://www.cs.cmu.edu/~15110-s26/practice/unit5/cs-history.html"
+        "url": "https://www.cs.cmu.edu/~15110-s26/practice/unit5/cs-history.html"
       },
       "tags": [
         "history",
@@ -16918,7 +16918,7 @@
       "interesting_fact": "range(n) всегда генерирует n элементов: от 0 до n-1.",
       "source": {
         "title": "CMU — While Loops",
-        "url": "http://www.cs.cmu.edu/~15110-s25/practice/unit1/while_loops.html"
+        "url": "https://www.cs.cmu.edu/~15110-s25/practice/unit1/while_loops.html"
       },
       "tags": [
         "python",
@@ -17262,7 +17262,7 @@
       "interesting_fact": "Шинная топология устарела из-за сложности диагностики обрывов.",
       "source": {
         "title": "МИИТ — Сетевые технологии",
-        "url": "http://miit.ru/content/%D0%A0%D0%9F%D0%94.pdf?id_wm=1052628"
+        "url": "https://miit.ru/content/%D0%A0%D0%9F%D0%94.pdf?id_wm=1052628"
       },
       "tags": [
         "networks",
@@ -17564,7 +17564,7 @@
       "interesting_fact": "WAN (Wide Area Network) — глобальная сеть, соединяющая LAN по всему миру.",
       "source": {
         "title": "МИИТ — Сетевые технологии",
-        "url": "http://miit.ru/content/%D0%A0%D0%9F%D0%94.pdf?id_wm=1052628"
+        "url": "https://miit.ru/content/%D0%A0%D0%9F%D0%94.pdf?id_wm=1052628"
       },
       "tags": [
         "networks",
@@ -18749,6 +18749,10 @@
         {
           "id": "B",
           "text": "Сортирует результаты"
+        },
+        {
+          "id": "C",
+          "text": "Объединяет несколько таблиц в один результат"
         },
         {
           "id": "D",
